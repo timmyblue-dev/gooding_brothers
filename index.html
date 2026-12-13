@@ -467,3 +467,544 @@
               </p>
             </div>
             <div>
+              <button
+                type="button"
+                data-preset-surface="Patio / Deck / Fence"
+                class="preset-surface-btn inline-flex items-center justify-center rounded-lg bg-gbAmber hover:bg-amber-400 text-gbNavy font-accent font-bold text-xs sm:text-sm px-4 py-2.5 transition-colors"
+              >
+                Get Estimate for Patios &amp; Fences &rarr;
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="rounded-2xl bg-gbNavyCard border border-gbBorderDark p-6 sm:p-7 flex flex-col justify-between gap-5">
+            <div class="space-y-2.5">
+              <div class="font-accent text-xs font-bold uppercase tracking-wider text-gbBlue">Trim &amp; Commercial</div>
+              <h3 class="font-heading font-bold text-xl text-gbWhite">Gutters, Fascia, Entryways &amp; Storefronts</h3>
+              <p class="text-sm text-gbInkMuted leading-relaxed">
+                Targets exterior gutter faces, entry steps, covered walkways, and business fronts that set the tone for every visitor.
+              </p>
+            </div>
+            <div>
+              <button
+                type="button"
+                data-preset-surface="Gutters / Trim / Commercial"
+                class="preset-surface-btn inline-flex items-center justify-center rounded-lg bg-gbAmber hover:bg-amber-400 text-gbNavy font-accent font-bold text-xs sm:text-sm px-4 py-2.5 transition-colors"
+              >
+                Get Estimate for Trim &amp; Entryways &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: ESTIMATE FORM SECTION (Light Surface #FFFFFF / #F8FAFC) -->
+    <section id="estimate" class="bg-gbWhite text-gbNavy py-20 lg:py-24">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <div class="font-accent text-xs font-bold uppercase tracking-widest text-gbBlue mb-2">
+            Free Estimate Request
+          </div>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-4xl tracking-tight text-gbNavy mb-3">
+            Tell Us About Your Property &amp; Surfaces
+          </h2>
+          <p class="text-gbInkDarkMuted text-sm sm:text-base leading-relaxed">
+            Share a few details below and we will follow up with a clear, no-obligation estimate.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-gbLightSurface border border-gbBorderLight p-6 sm:p-10 shadow-sm">
+          <form id="estimate-form" novalidate class="space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <!-- Name -->
+              <div>
+                <label for="name" class="block font-accent text-xs font-bold uppercase tracking-wider text-gbNavy mb-2">
+                  Full Name <span class="text-gbAmber">*</span>
+                </label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  required
+                  placeholder="Your name"
+                  class="gb-input w-full rounded-lg bg-gbWhite border border-gbBorderLight px-4 py-3 text-sm text-gbNavy placeholder:text-slate-400"
+                />
+              </div>
+
+              <!-- Phone -->
+              <div>
+                <label for="phone" class="block font-accent text-xs font-bold uppercase tracking-wider text-gbNavy mb-2">
+                  Phone Number <span class="text-gbAmber">*</span>
+                </label>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  required
+                  placeholder="(555) 234-5678"
+                  class="gb-input w-full rounded-lg bg-gbWhite border border-gbBorderLight px-4 py-3 text-sm text-gbNavy placeholder:text-slate-400"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <!-- Email -->
+              <div>
+                <label for="email" class="block font-accent text-xs font-bold uppercase tracking-wider text-gbNavy mb-2">
+                  Email Address
+                </label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  class="gb-input w-full rounded-lg bg-gbWhite border border-gbBorderLight px-4 py-3 text-sm text-gbNavy placeholder:text-slate-400"
+                />
+              </div>
+
+              <!-- Service -->
+              <div>
+                <label for="service" class="block font-accent text-xs font-bold uppercase tracking-wider text-gbNavy mb-2">
+                  Service Needed
+                </label>
+                <select
+                  id="service"
+                  name="service"
+                  class="gb-input w-full rounded-lg bg-gbWhite border border-gbBorderLight px-4 py-3 text-sm text-gbNavy"
+                >
+                  <option value="">Select a service...</option>
+                  <option value="House Soft Washing">House Soft Washing</option>
+                  <option value="Driveway & Concrete Cleaning">Driveway &amp; Concrete Cleaning</option>
+                  <option value="Patios, Decks & Fences">Patios, Decks &amp; Fences</option>
+                  <option value="Gutter Exterior Brightening">Gutter Exterior Brightening</option>
+                  <option value="Commercial Storefronts & Walkways">Commercial Storefronts &amp; Walkways</option>
+                  <option value="Full Property Exterior Bundle">Full Property Exterior Bundle</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Surface -->
+            <div>
+              <label for="surface" class="block font-accent text-xs font-bold uppercase tracking-wider text-gbNavy mb-2">
+                Primary Surface Type
+              </label>
+              <input
+                id="surface"
+                name="surface"
+                type="text"
+                placeholder="e.g., Vinyl siding, concrete driveway, brick patio, wood fence"
+                class="gb-input w-full rounded-lg bg-gbWhite border border-gbBorderLight px-4 py-3 text-sm text-gbNavy placeholder:text-slate-400"
+              />
+            </div>
+
+            <!-- Project Details -->
+            <div>
+              <label for="details" class="block font-accent text-xs font-bold uppercase tracking-wider text-gbNavy mb-2">
+                Project Notes &amp; Location
+              </label>
+              <textarea
+                id="details"
+                name="details"
+                rows="4"
+                placeholder="Tell us about your city/area, approximate size or stories, and any stains or areas of focus..."
+                class="gb-input w-full rounded-lg bg-gbWhite border border-gbBorderLight px-4 py-3 text-sm text-gbNavy placeholder:text-slate-400"
+              ></textarea>
+            </div>
+
+            <!-- Unchecked SMS / Text Opt-In Checkbox -->
+            <div class="rounded-xl bg-gbWhite border border-gbBorderLight p-4">
+              <label for="sms_opt_in" class="flex items-start gap-3 cursor-pointer select-none">
+                <input
+                  id="sms_opt_in"
+                  name="sms_opt_in"
+                  type="checkbox"
+                  class="mt-1 h-4 w-4 rounded border-slate-300 text-gbBlue focus:ring-gbBlue shrink-0"
+                />
+                <span class="text-xs sm:text-sm text-gbInkDarkMuted leading-relaxed">
+                  <strong class="text-gbNavy font-semibold">SMS / Text Updates (Optional):</strong>
+                  By checking this box, I agree to receive estimate updates, scheduling texts, and service messages from Good Brothers Pressure Washing. Message and data rates may apply; message frequency varies. Reply STOP to opt out or HELP for help. See our
+                  <a href="#sms-terms" data-modal-target="sms-terms" class="open-policy-modal underline font-semibold text-gbBlue hover:text-blue-700">
+                    SMS Terms
+                  </a>.
+                </span>
+              </label>
+            </div>
+
+            <!-- Form Status Feedback -->
+            <div id="form-status" role="status" aria-live="polite" class="hidden rounded-lg p-4 text-sm font-medium"></div>
+
+            <!-- Submit Button -->
+            <div class="pt-1">
+              <button
+                type="submit"
+                id="submit-estimate-btn"
+                class="w-full inline-flex items-center justify-center rounded-lg bg-gbBlue hover:bg-blue-600 disabled:opacity-60 text-gbWhite font-accent font-bold text-sm sm:text-base px-6 py-4 shadow-md transition-colors cursor-pointer"
+              >
+                Submit Free Estimate Request
+              </button>
+
+              <!-- Privacy Note Under Submit Button -->
+              <p class="mt-3 text-xs text-gbInkDarkMuted leading-relaxed text-center">
+                Your contact and property details are used strictly to prepare and follow up on your estimate request—never sold to third parties. Review our
+                <a href="#privacy-policy" data-modal-target="privacy-policy" class="open-policy-modal underline font-semibold text-gbNavy hover:text-gbBlue">
+                  Privacy Policy
+                </a>
+                and
+                <a href="#terms-of-use" data-modal-target="terms-of-use" class="open-policy-modal underline font-semibold text-gbNavy hover:text-gbBlue">
+                  Terms of Use
+                </a>.
+              </p>
+            </div>
+          </form>
+        </div>
+
+        <!-- First-Party Analytics & Tracking Notice -->
+        <div class="mt-6 rounded-xl bg-gbLightSurface border border-gbBorderLight px-5 py-4 text-xs text-gbInkDarkMuted leading-relaxed">
+          <strong class="font-accent font-bold text-gbNavy">First-Party Analytics &amp; Tracking Notice:</strong>
+          This site uses lightweight first-party measurements and standard form submission logs to understand page visits, estimate requests, and service interest so we can improve site reliability and response quality. We do not rely on third-party ad-network cookie walls to view this page.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (Brand/Portfolio Line, Core Navigation Links, Policy & Legal, Copyright Line) -->
+  <footer class="bg-gbNavy text-gbWhite border-t border-gbBorderDark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-gbBorderDark">
+        <!-- Brand & Portfolio Line -->
+        <div class="md:col-span-6 space-y-3">
+          <div class="flex items-center gap-3">
+            <svg class="w-10 h-10 shrink-0" viewBox="0 0 64 64" role="img" aria-label="Good Brothers Mark">
+              <use href="#gb-mark-bar"></use>
+            </svg>
+            <div>
+              <div class="font-heading font-extrabold text-base text-gbWhite">Good Brothers Pressure Washing</div>
+              <div class="font-accent text-xs font-semibold text-gbAmber">One Standard....Exceptionally Clean.</div>
+            </div>
+          </div>
+          <p class="text-sm text-gbInkMuted leading-relaxed max-w-lg">
+            Part of the <strong class="text-gbWhite font-semibold">Tzurix</strong> portfolio (<a href="https://tzurix.com" target="_blank" rel="noopener noreferrer" class="underline hover:text-gbWhite">tzurix.com</a>) — dedicated to disciplined exterior cleaning, surface preservation, and straightforward customer service.
+          </p>
+        </div>
+
+        <!-- Core Navigation Links -->
+        <div class="md:col-span-3 space-y-3">
+          <div class="font-accent text-xs font-bold uppercase tracking-widest text-gbAmber">Navigation</div>
+          <ul class="space-y-2 text-sm text-gbInkMuted">
+            <li><a href="#hero" class="hover:text-gbWhite transition-colors">Overview</a></li>
+            <li><a href="#services" class="hover:text-gbWhite transition-colors">Services</a></li>
+            <li><a href="#restore" class="hover:text-gbWhite transition-colors">What We Restore</a></li>
+            <li><a href="#estimate" class="hover:text-gbWhite transition-colors">Request Free Estimate</a></li>
+          </ul>
+        </div>
+
+        <!-- Policy & Legal Links -->
+        <div class="md:col-span-3 space-y-3">
+          <div class="font-accent text-xs font-bold uppercase tracking-widest text-gbAmber">Policy &amp; Legal</div>
+          <ul class="space-y-2 text-sm text-gbInkMuted">
+            <li>
+              <a href="#privacy-policy" data-modal-target="privacy-policy" class="open-policy-modal hover:text-gbWhite transition-colors">
+                Privacy Policy
+              </a>
+            </li>
+            <li>
+              <a href="#terms-of-use" data-modal-target="terms-of-use" class="open-policy-modal hover:text-gbWhite transition-colors">
+                Terms of Use
+              </a>
+            </li>
+            <li>
+              <a href="#sms-terms" data-modal-target="sms-terms" class="open-policy-modal hover:text-gbWhite transition-colors">
+                SMS / Text Terms
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright Line -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gbInkMuted">
+        <p>&copy; <span id="copyright-year">2026</span> Good Brothers Pressure Washing &amp; Tzurix. All rights reserved.</p>
+        <p>One Standard....Exceptionally Clean.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- POLICY & LEGAL MODAL DIALOG -->
+  <div
+    id="policy-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="policy-modal-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4"
+  >
+    <div class="relative w-full max-w-xl rounded-2xl bg-gbWhite text-gbNavy border border-gbBorderLight shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-gbBorderLight bg-gbLightSurface">
+        <h3 id="policy-modal-title" class="font-heading font-extrabold text-lg text-gbNavy">Policy Information</h3>
+        <button
+          type="button"
+          id="close-policy-modal"
+          aria-label="Close modal"
+          class="rounded-lg p-1.5 text-gbInkDarkMuted hover:bg-slate-200 hover:text-gbNavy transition-colors cursor-pointer"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="policy-modal-body" class="p-6 space-y-3 text-sm text-gbInkDarkMuted leading-relaxed max-h-[70vh] overflow-y-auto"></div>
+      <div class="px-6 py-4 border-t border-gbBorderLight bg-gbLightSurface flex justify-end">
+        <button
+          type="button"
+          id="done-policy-modal"
+          class="rounded-lg bg-gbBlue hover:bg-blue-600 text-gbWhite font-accent font-semibold text-sm px-5 py-2 transition-colors cursor-pointer"
+        >
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE SCRIPTS -->
+  <script>
+    (function () {
+      const WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbxmh0pN02CNrtAYETDVkId5Teym9mC8MoHG1pRk0D7zKEAjRLZvyghBVZTPgQ2-Be9I/exec';
+
+      // Copyright year
+      const yearEl = document.getElementById('copyright-year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // Mobile menu toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      if (menuBtn && mobileNav) {
+        menuBtn.addEventListener('click', function () {
+          const isOpen = !mobileNav.classList.contains('hidden');
+          mobileNav.classList.toggle('hidden', isOpen);
+          menuBtn.setAttribute('aria-expanded', String(!isOpen));
+          if (iconOpen) iconOpen.classList.toggle('hidden', !isOpen);
+          if (iconClose) iconClose.classList.toggle('hidden', isOpen);
+        });
+
+        mobileNav.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileNav.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            if (iconOpen) iconOpen.classList.remove('hidden');
+            if (iconClose) iconClose.classList.add('hidden');
+          });
+        });
+      }
+
+      // Preset service & surface triggers
+      const serviceSelect = document.getElementById('service');
+      const surfaceInput = document.getElementById('surface');
+
+      document.querySelectorAll('.preset-service-link').forEach(function (link) {
+        link.addEventListener('click', function () {
+          const preset = link.getAttribute('data-preset-service');
+          if (preset && serviceSelect) {
+            const matchingOption = Array.from(serviceSelect.options).find(function (opt) {
+              return opt.value === preset;
+            });
+            if (matchingOption) {
+              serviceSelect.value = preset;
+            }
+          }
+        });
+      });
+
+      document.querySelectorAll('.preset-surface-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const presetSurface = btn.getAttribute('data-preset-surface');
+          if (presetSurface && surfaceInput) {
+            surfaceInput.value = presetSurface;
+          }
+          const estimateSection = document.getElementById('estimate');
+          if (estimateSection) {
+            estimateSection.scrollIntoView({ behavior: 'smooth' });
+          }
+          if (surfaceInput) {
+            setTimeout(function () {
+              surfaceInput.focus();
+            }, 350);
+          }
+        });
+      });
+
+      // Policy modals (#privacy-policy, #terms-of-use, #sms-terms)
+      const modalEl = document.getElementById('policy-modal');
+      const modalTitleEl = document.getElementById('policy-modal-title');
+      const modalBodyEl = document.getElementById('policy-modal-body');
+      const closeModalBtn = document.getElementById('close-policy-modal');
+      const doneModalBtn = document.getElementById('done-policy-modal');
+
+      const POLICIES = {
+        'privacy-policy': {
+          title: 'Privacy Policy',
+          html: `
+            <p><strong class="text-gbNavy">Information We Collect:</strong> When you request an estimate, we collect the contact information and property/surface details you provide (such as your name, phone number, email address, selected service, surface type, project notes, and optional SMS consent choice).</p>
+            <p><strong class="text-gbNavy">How We Use Information:</strong> We use your submission to prepare estimates, schedule or coordinate service inquiries, and improve our offerings under Good Brothers Pressure Washing and Tzurix. We do not sell your personal contact information to third parties.</p>
+            <p><strong class="text-gbNavy">Analytics &amp; Retention:</strong> We use first-party site analytics and operational logs to maintain performance and track estimate submissions. Contact us if you would like to update or remove submitted inquiry details.</p>
+          `,
+        },
+        'terms-of-use': {
+          title: 'Terms of Use',
+          html: `
+            <p><strong class="text-gbNavy">Estimates &amp; Scope:</strong> Information provided on this website is for general informational and estimate-request purposes. Final pricing and scope depend on on-site or verified property conditions, surface material, and requested work.</p>
+            <p><strong class="text-gbNavy">Acceptable Use:</strong> Please submit accurate information when requesting an estimate and do not misuse or disrupt the site or submission endpoint.</p>
+            <p><strong class="text-gbNavy">Updates:</strong> Good Brothers Pressure Washing and Tzurix may update page content, service descriptions, and these terms from time to time.</p>
+          `,
+        },
+        'sms-terms': {
+          title: 'SMS / Text Messaging Terms',
+          html: `
+            <p><strong class="text-gbNavy">Consent &amp; Opt-In:</strong> Checking the SMS / Text Updates box is optional and is not required to request an estimate. By opting in, you consent to receive text messages from Good Brothers Pressure Washing regarding estimates, appointments, and service updates.</p>
+            <p><strong class="text-gbNavy">Frequency, Rates &amp; Opt-Out:</strong> Message frequency varies based on your inquiry or service activity. Standard message and data rates may apply. Reply <strong class="text-gbNavy">STOP</strong> to cancel at any time or <strong class="text-gbNavy">HELP</strong> for assistance.</p>
+          `,
+        },
+      };
+
+      function openPolicyModal(key, hashTarget) {
+        const policy = POLICIES[key];
+        if (!policy || !modalEl || !modalTitleEl || !modalBodyEl) return;
+        modalTitleEl.textContent = policy.title;
+        modalBodyEl.innerHTML = policy.html;
+        modalEl.classList.remove('hidden');
+        modalEl.classList.add('flex');
+        if (hashTarget && history && history.replaceState) {
+          history.replaceState(null, '', '#' + hashTarget);
+        }
+      }
+
+      function closePolicyModal() {
+        if (!modalEl) return;
+        modalEl.classList.add('hidden');
+        modalEl.classList.remove('flex');
+        if (window.location.hash && ['#privacy-policy', '#terms-of-use', '#sms-terms'].includes(window.location.hash)) {
+          if (history && history.replaceState) {
+            history.replaceState(null, '', window.location.pathname + window.location.search);
+          }
+        }
+      }
+
+      document.querySelectorAll('.open-policy-modal').forEach(function (trigger) {
+        trigger.addEventListener('click', function (e) {
+          const targetKey = trigger.getAttribute('data-modal-target');
+          if (targetKey && POLICIES[targetKey]) {
+            e.preventDefault();
+            openPolicyModal(targetKey, targetKey);
+          }
+        });
+      });
+
+      if (closeModalBtn) closeModalBtn.addEventListener('click', closePolicyModal);
+      if (doneModalBtn) doneModalBtn.addEventListener('click', closePolicyModal);
+      if (modalEl) {
+        modalEl.addEventListener('click', function (e) {
+          if (e.target === modalEl) {
+            closePolicyModal();
+          }
+        });
+      }
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && modalEl && !modalEl.classList.contains('hidden')) {
+          closePolicyModal();
+        }
+      });
+
+      // Open modal if loaded directly with a policy hash
+      const initialHash = window.location.hash ? window.location.hash.replace('#', '') : '';
+      if (POLICIES[initialHash]) {
+        openPolicyModal(initialHash, initialHash);
+      }
+
+      // Estimate Form Submission
+      const formEl = document.getElementById('estimate-form');
+      const statusEl = document.getElementById('form-status');
+      const submitBtn = document.getElementById('submit-estimate-btn');
+
+      function showStatus(type, message) {
+        if (!statusEl) return;
+        statusEl.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-900', 'border', 'border-emerald-200', 'bg-amber-50', 'text-amber-950', 'border-amber-200');
+        if (type === 'success') {
+          statusEl.classList.add('bg-emerald-50', 'text-emerald-900', 'border', 'border-emerald-200');
+        } else {
+          statusEl.classList.add('bg-amber-50', 'text-amber-950', 'border', 'border-amber-200');
+        }
+        statusEl.textContent = message;
+      }
+
+      if (formEl) {
+        formEl.addEventListener('submit', async function (e) {
+          e.preventDefault();
+
+          const nameVal = (document.getElementById('name')?.value || '').trim();
+          const phoneVal = (document.getElementById('phone')?.value || '').trim();
+          const emailVal = (document.getElementById('email')?.value || '').trim();
+          const serviceVal = (document.getElementById('service')?.value || '').trim();
+          const surfaceVal = (document.getElementById('surface')?.value || '').trim();
+          const detailsVal = (document.getElementById('details')?.value || '').trim();
+          const smsOptIn = Boolean(document.getElementById('sms_opt_in')?.checked);
+
+          if (!nameVal || !phoneVal) {
+            showStatus('error', 'Please enter your name and phone number so we can follow up on your estimate.');
+            return;
+          }
+
+          const payload = {
+            name: nameVal,
+            phone: phoneVal,
+            email: emailVal,
+            service: serviceVal,
+            surface: surfaceVal,
+            details: detailsVal,
+            sms_opt_in: smsOptIn,
+            source: window.location.href,
+            submitted_at: new Date().toISOString(),
+          };
+
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending Request...';
+          }
+
+          try {
+            await fetch(WEBHOOK_URL, {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: {
+                'Content-Type': 'text/plain;charset=utf-8',
+              },
+              body: JSON.stringify(payload),
+            });
+
+            formEl.reset();
+            showStatus(
+              'success',
+              'Thank you! Your estimate request has been submitted. We will review your details and follow up shortly.'
+            );
+          } catch (err) {
+            showStatus(
+              'error',
+              'We could not send your request automatically. Please try again in a moment.'
+            );
+          } finally {
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.textContent = 'Submit Free Estimate Request';
+            }
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
