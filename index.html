@@ -17,7 +17,7 @@
     rel="stylesheet"
   />
 
-  <!-- Brand Design Tokens (Midnight Navy #0A192F, Electric Blue #007BFF, Crisp White #FFFFFF, Bright Safety Amber #F59E0B) -->
+  <!-- Brand Design Tokens (Midnight Navy #0A192F, Electric Blue #007BFF, Bright Safety Amber #F59E0B) -->
   <script>
     tailwind.config = {
       theme: {
@@ -91,699 +91,674 @@
     </defs>
   </svg>
 
-  <!-- 1) STICKY TOP NAVIGATION HEADER (Crisp White #FFFFFF) -->
+  <!-- STICKY TOP NAVIGATION HEADER (Light Contrast Bar #FFFFFF) -->
   <header class="sticky top-0 z-40 bg-gbWhite text-gbNavy border-b border-gbBorderLight shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-20 flex items-center justify-between gap-4">
       <!-- Brand Identity -->
       <a href="#hero" class="flex items-center gap-3.5 min-w-0 group">
-        <svg class="w-11 h-11 shrink-0" viewBox="0 0 64 64" role="img" aria-label="Good Brothers Precision Bar Monogram">
+        <svg class="w-11 h-11 shrink-0" viewBox="0 0 64 64" role="img" aria-label="Good Brothers Pressure Washing GB monogram">
           <use href="#gb-mark-bar"></use>
         </svg>
         <div class="min-w-0">
-          <div class="font-heading font-extrabold text-sm sm:text-base tracking-tight text-gbNavy truncate group-hover:text-gbBlue transition-colors">
+          <div class="font-heading font-extrabold text-sm sm:text-base tracking-tight text-gbNavy truncate">
             Good Brothers Pressure Washing
           </div>
-          <div class="font-accent text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.12em] text-gbBlue truncate">
-            ONE STANDARD....EXCEPTIONALLY CLEAN.
+          <div class="font-accent text-[11px] sm:text-xs font-semibold text-gbInkDarkMuted tracking-wide truncate">
+            One Standard....Exceptionally Clean.
           </div>
         </div>
       </a>
 
       <!-- Desktop Navigation -->
-      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-7">
-        <a href="#services" class="font-accent text-sm font-semibold text-gbInkDarkMuted hover:text-gbNavy transition-colors">
-          Services
-        </a>
-        <a href="#restore" class="font-accent text-sm font-semibold text-gbInkDarkMuted hover:text-gbNavy transition-colors">
-          What We Restore
-        </a>
-        <a
-          href="#estimate"
-          class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-gbAmber text-gbNavy font-accent text-sm font-bold hover:bg-amber-400 transition-colors duration-200 shadow-sm"
-        >
-          Request an Estimate
-        </a>
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7 text-sm font-semibold text-gbNavy">
+        <a href="#services" class="hover:text-gbBlue transition-colors">Services</a>
+        <a href="#restore" class="hover:text-gbBlue transition-colors">What We Restore</a>
+        <a href="#estimate" class="hover:text-gbBlue transition-colors">Free Estimate</a>
       </nav>
 
-      <!-- Mobile Menu Toggle -->
-      <button
-        id="mobileMenuToggle"
-        type="button"
-        aria-label="Toggle navigation menu"
-        aria-expanded="false"
-        aria-controls="mobileMenuDrawer"
-        class="md:hidden p-2.5 rounded-xl bg-gbLightSurface border border-gbBorderLight text-gbNavy hover:border-gbBlue transition cursor-pointer"
-      >
-        <svg id="hamburgerIcon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-        </svg>
-        <svg id="closeIcon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-        </svg>
-      </button>
+      <!-- Header Primary CTA + Mobile Toggle -->
+      <div class="flex items-center gap-3 shrink-0">
+        <a
+          href="#estimate"
+          class="hidden sm:inline-flex items-center justify-center rounded-lg bg-gbBlue hover:bg-blue-600 text-gbWhite font-accent font-semibold text-sm px-4 py-2.5 shadow-sm transition-colors"
+        >
+          Get Free Estimate
+        </a>
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
+          class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-gbBorderLight text-gbNavy hover:bg-gbLightSurface transition-colors"
+        >
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
     </div>
 
     <!-- Mobile Navigation Drawer -->
-    <div id="mobileMenuDrawer" class="hidden md:hidden bg-gbWhite border-t border-gbBorderLight px-4 py-4 space-y-2.5">
-      <a href="#services" class="block px-3 py-2 rounded-xl font-accent text-sm font-semibold text-gbNavy hover:bg-gbLightSurface">
+    <div id="mobile-nav" class="hidden md:hidden border-t border-gbBorderLight bg-gbWhite px-4 py-4 space-y-2">
+      <a href="#services" class="mobile-nav-link block rounded-lg px-3 py-2 text-sm font-semibold text-gbNavy hover:bg-gbLightSurface">
         Services
       </a>
-      <a href="#restore" class="block px-3 py-2 rounded-xl font-accent text-sm font-semibold text-gbNavy hover:bg-gbLightSurface">
+      <a href="#restore" class="mobile-nav-link block rounded-lg px-3 py-2 text-sm font-semibold text-gbNavy hover:bg-gbLightSurface">
         What We Restore
+      </a>
+      <a href="#estimate" class="mobile-nav-link block rounded-lg px-3 py-2 text-sm font-semibold text-gbNavy hover:bg-gbLightSurface">
+        Free Estimate
       </a>
       <a
         href="#estimate"
-        class="block w-full text-center px-5 py-3 rounded-full bg-gbAmber text-gbNavy font-accent text-sm font-bold hover:bg-amber-400 transition-colors"
+        class="mobile-nav-link mt-2 flex items-center justify-center rounded-lg bg-gbBlue hover:bg-blue-600 text-gbWhite font-accent font-semibold text-sm px-4 py-2.5"
       >
-        Request an Estimate
+        Get Free Estimate
       </a>
     </div>
   </header>
 
-  <!-- 2) HERO SECTION (#hero — Midnight Navy #0A192F with Layered Exterior Backdrop) -->
-  <section id="hero" class="relative overflow-hidden bg-gbNavy text-gbWhite border-b border-gbBorderDark">
-    <!-- Layered Architectural Exterior & Driveway Background Imagery -->
-    <div aria-hidden="true" class="pointer-events-none absolute inset-0 select-none">
-      <svg
-        class="w-full h-full object-cover opacity-35"
-        viewBox="0 0 1440 760"
-        preserveAspectRatio="xMidYMid slice"
-        role="presentation"
-      >
-        <defs>
-          <linearGradient id="gbHeroSkyGrad" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#071222" />
-            <stop offset="55%" stop-color="#0E2647" />
-            <stop offset="100%" stop-color="#0A192F" />
-          </linearGradient>
-          <linearGradient id="gbHeroDrivewayGrad" x1="0.5" y1="0" x2="0.5" y2="1">
-            <stop offset="0%" stop-color="#132F58" />
-            <stop offset="100%" stop-color="#071222" />
-          </linearGradient>
-          <pattern id="gbSidingLines" width="12" height="14" patternUnits="userSpaceOnUse">
-            <line x1="0" y1="13.5" x2="12" y2="13.5" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1" />
-          </pattern>
-        </defs>
+  <main>
+    <!-- SECTION 1: HERO SECTION (Dark Primary Canvas #0A192F) -->
+    <section id="hero" class="relative bg-gbNavy text-gbWhite pt-14 pb-20 lg:pt-20 lg:pb-28 border-b border-gbBorderDark">
+      <!-- Subtle architectural grid accent -->
+      <div
+        aria-hidden="true"
+        class="pointer-events-none absolute inset-0 opacity-[0.04]"
+        style="background-image: linear-gradient(to right, #FFFFFF 1px, transparent 1px), linear-gradient(to bottom, #FFFFFF 1px, transparent 1px); background-size: 48px 48px;"
+      ></div>
 
-        <!-- Base Backdrop -->
-        <rect x="0" y="0" width="1440" height="760" fill="url(#gbHeroSkyGrad)" />
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Copy Column -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 rounded-full bg-gbNavyElevated border border-gbBorderDark px-3.5 py-1.5 text-xs font-accent font-semibold tracking-wider uppercase text-gbAmber">
+            <span class="w-2 h-2 rounded-full bg-gbAmber"></span>
+            Precision Exterior Cleaning &amp; Surface Care
+          </div>
 
-        <!-- Subtle Architectural Grid & Precision Accent Lines -->
-        <g stroke="#007BFF" stroke-opacity="0.12" stroke-width="1">
-          <line x1="0" y1="150" x2="1440" y2="150" />
-          <line x1="0" y1="320" x2="1440" y2="320" />
-          <line x1="920" y1="0" x2="920" y2="760" />
-          <line x1="1180" y1="0" x2="1180" y2="760" />
-        </g>
-
-        <!-- Clean Driveway & Walkway Perspective Planes -->
-        <polygon points="620,450 1120,450 1440,760 360,760" fill="url(#gbHeroDrivewayGrad)" />
-        <line x1="870" y1="450" x2="900" y2="760" stroke="#007BFF" stroke-opacity="0.24" stroke-width="2" />
-        <line x1="745" y1="450" x2="625" y2="760" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5" />
-        <line x1="995" y1="450" x2="1175" y2="760" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="1.5" />
-
-        <!-- Architectural Home Elevation & Siding Silhouette (Right Side) -->
-        <g transform="translate(830, 125)">
-          <polygon points="240,20 20,175 460,175" fill="#0D2240" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="2" />
-          <line x1="240" y1="20" x2="240" y2="175" stroke="#38BDF8" stroke-opacity="0.2" stroke-width="1.5" />
-
-          <rect x="55" y="175" width="370" height="150" fill="#10294C" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5" />
-          <rect x="55" y="175" width="370" height="150" fill="url(#gbSidingLines)" />
-
-          <rect x="95" y="205" width="76" height="62" rx="4" fill="#071222" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" />
-          <line x1="133" y1="205" x2="133" y2="267" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1" />
-          <line x1="95" y1="236" x2="171" y2="236" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1" />
-
-          <rect x="309" y="205" width="76" height="62" rx="4" fill="#071222" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" />
-          <line x1="347" y1="205" x2="347" y2="267" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1" />
-          <line x1="309" y1="236" x2="385" y2="236" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1" />
-
-          <rect x="206" y="205" width="68" height="120" rx="4" fill="#0A192F" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="1.5" />
-          <rect x="190" y="325" width="100" height="14" rx="2" fill="#173866" />
-        </g>
-
-        <!-- Subtle Wash Spray Arc -->
-        <path
-          d="M660 540 Q880 330 1160 355"
-          fill="none"
-          stroke="#007BFF"
-          stroke-opacity="0.22"
-          stroke-width="3"
-          stroke-dasharray="8 8"
-        />
-      </svg>
-
-      <!-- Midnight Navy Scrim for High Text Legibility -->
-      <div class="absolute inset-0 bg-gradient-to-r from-gbNavy via-gbNavy/90 to-gbNavy/55"></div>
-      <div class="absolute inset-0 bg-gradient-to-t from-gbNavy via-transparent to-gbNavy/40"></div>
-    </div>
-
-    <!-- Hero Content -->
-    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-16 sm:py-24 lg:py-28">
-      <div class="max-w-3xl space-y-6">
-        <div class="flex items-center gap-3.5">
-          <svg class="w-12 h-12 shrink-0" viewBox="0 0 64 64" role="img" aria-label="Good Brothers Precision Bar Monogram">
-            <use href="#gb-mark-bar"></use>
-          </svg>
-          <span class="font-accent text-xs font-bold uppercase tracking-[0.18em] text-gbBlue">
+          <h1 class="font-heading font-black text-3xl sm:text-5xl lg:text-[3.25rem] leading-[1.1] tracking-tight text-gbWhite">
             One Standard....Exceptionally Clean.
-          </span>
-        </div>
+          </h1>
 
-        <h1 class="font-heading font-black text-3xl sm:text-5xl lg:text-[54px] text-gbWhite leading-[1.08] tracking-tight">
-          Exterior washing for lasting curb appeal
-        </h1>
-
-        <p class="text-lg sm:text-2xl font-medium text-gbInkMuted leading-relaxed">
-          We get the job done right, the very first time
-        </p>
-
-        <div class="pt-2 flex flex-wrap items-center gap-4">
-          <a
-            href="#estimate"
-            class="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-gbAmber text-gbNavy font-accent font-bold text-sm sm:text-base hover:bg-amber-400 transition-colors duration-200 shadow-lg shadow-amber-500/15"
-          >
-            <span>Request an Estimate</span>
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
-            </svg>
-          </a>
-          <a
-            href="#services"
-            class="inline-flex items-center justify-center px-6 py-4 rounded-full bg-gbWhite/10 text-gbWhite border border-gbBorderDark font-accent font-semibold text-sm sm:text-base hover:bg-gbWhite/15 transition-colors duration-200"
-          >
-            Explore Services
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 3) CORE SERVICES SECTION (#services — Light Surface) -->
-  <section id="services" class="py-16 sm:py-24 bg-gbLightSurface text-gbNavy border-b border-gbBorderLight">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 space-y-12">
-      <div class="max-w-2xl">
-        <p class="font-accent text-xs font-bold uppercase tracking-[0.18em] text-gbBlue mb-2">
-          Core Services
-        </p>
-        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-gbNavy tracking-tight">
-          Tailored washing for every property type.
-        </h2>
-        <p class="mt-3 text-base text-gbInkDarkMuted leading-relaxed">
-          We match pressure and surface treatment to each exterior material so concrete, siding, and commercial properties look clean without damage.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
-        <!-- Service 1: Homeowners -->
-        <article class="rounded-3xl bg-gbWhite border border-gbBorderLight p-7 sm:p-8 flex flex-col justify-between shadow-sm hover:border-gbBlue transition-colors duration-200">
-          <div class="space-y-4">
-            <span class="inline-block font-accent text-xs font-bold uppercase tracking-[0.16em] text-gbBlue">
-              01 · Homeowners
-            </span>
-            <h3 class="font-heading font-bold text-2xl text-gbNavy">
-              Homeowners
-            </h3>
-            <p class="text-sm sm:text-base text-gbInkDarkMuted leading-relaxed">
-              Driveways, walkways, patios, and house siding washed carefully to lift algae, mildew, and everyday grime while protecting landscaping and trim.
-            </p>
-          </div>
-          <div class="mt-8 pt-5 border-t border-gbBorderLight">
-            <a
-              href="#estimate"
-              data-preset-reason="Residential Estimate"
-              class="gb-service-cta w-full inline-flex items-center justify-between px-5 py-3 rounded-xl bg-gbNavy text-gbWhite font-accent font-bold text-sm hover:bg-gbBlue transition-colors duration-200"
-            >
-              <span>Request an Estimate</span>
-              <span aria-hidden="true">→</span>
-            </a>
-          </div>
-        </article>
-
-        <!-- Service 2: HOAs & Property Managers -->
-        <article class="rounded-3xl bg-gbWhite border border-gbBorderLight p-7 sm:p-8 flex flex-col justify-between shadow-sm hover:border-gbBlue transition-colors duration-200">
-          <div class="space-y-4">
-            <span class="inline-block font-accent text-xs font-bold uppercase tracking-[0.16em] text-gbBlue">
-              02 · HOAs &amp; Property Managers
-            </span>
-            <h3 class="font-heading font-bold text-2xl text-gbNavy">
-              HOAs &amp; Property Managers
-            </h3>
-            <p class="text-sm sm:text-base text-gbInkDarkMuted leading-relaxed">
-              Consistent, scheduled exterior washing across community entrances, breezeways, common walkways, and multi-unit siding with minimal resident disruption.
-            </p>
-          </div>
-          <div class="mt-8 pt-5 border-t border-gbBorderLight">
-            <a
-              href="#estimate"
-              data-preset-reason="HOA & Property Management"
-              class="gb-service-cta w-full inline-flex items-center justify-between px-5 py-3 rounded-xl bg-gbNavy text-gbWhite font-accent font-bold text-sm hover:bg-gbBlue transition-colors duration-200"
-            >
-              <span>Request an Estimate</span>
-              <span aria-hidden="true">→</span>
-            </a>
-          </div>
-        </article>
-
-        <!-- Service 3: Commercial Businesses -->
-        <article class="rounded-3xl bg-gbWhite border border-gbBorderLight p-7 sm:p-8 flex flex-col justify-between shadow-sm hover:border-gbBlue transition-colors duration-200">
-          <div class="space-y-4">
-            <span class="inline-block font-accent text-xs font-bold uppercase tracking-[0.16em] text-gbBlue">
-              03 · Commercial Businesses
-            </span>
-            <h3 class="font-heading font-bold text-2xl text-gbNavy">
-              Commercial Businesses
-            </h3>
-            <p class="text-sm sm:text-base text-gbInkDarkMuted leading-relaxed">
-              Storefront aprons, entryways, sidewalks, and exterior walls cleaned on dependable schedules so your business presents a sharp, welcoming front.
-            </p>
-          </div>
-          <div class="mt-8 pt-5 border-t border-gbBorderLight">
-            <a
-              href="#estimate"
-              data-preset-reason="Commercial Property Quote"
-              class="gb-service-cta w-full inline-flex items-center justify-between px-5 py-3 rounded-xl bg-gbNavy text-gbWhite font-accent font-bold text-sm hover:bg-gbBlue transition-colors duration-200"
-            >
-              <span>Request an Estimate</span>
-              <span aria-hidden="true">→</span>
-            </a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 4) WHAT WE RESTORE SECTION (#restore — Dark Surface #0A192F) -->
-  <section id="restore" class="py-16 sm:py-24 bg-gbNavy text-gbWhite border-b border-gbBorderDark">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 space-y-10">
-      <div class="max-w-2xl">
-        <p class="font-accent text-xs font-bold uppercase tracking-[0.18em] text-gbBlue mb-2">
-          What We Restore
-        </p>
-        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-gbWhite tracking-tight">
-          Surfaces we clean with care from day one.
-        </h2>
-        <p class="mt-3 text-base text-gbInkMuted leading-relaxed">
-          Our surface-first approach focuses on selecting the right wash method for each exterior material.
-        </p>
-      </div>
-
-      <!-- 3-Column Surface Guide (Amber #F59E0B buttons with dark #0A192F text, no header badges/pills) -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <!-- Surface 1: Concrete & Driveways -->
-        <article class="rounded-3xl bg-gbNavyElevated border border-gbBorderDark p-7 sm:p-8 flex flex-col justify-between hover:border-gbBlue/70 transition-colors duration-200">
-          <div class="space-y-4">
-            <h3 class="font-heading font-bold text-xl sm:text-2xl text-gbWhite leading-snug">
-              Concrete &amp; Driveways
-            </h3>
-            <p class="text-sm sm:text-base text-gbInkMuted leading-relaxed">
-              Driveways, aprons, patios, and concrete slabs treated to lift dark algae, mildew, and weather buildup for a more even finish.
-            </p>
-          </div>
-          <div class="mt-8 pt-5 border-t border-gbBorderDark">
-            <button
-              type="button"
-              data-reason="Residential Estimate"
-              data-prefill="Residential Estimate — Concrete & Driveways cleaning: "
-              class="gb-surface-card w-full inline-flex items-center justify-between gap-3 px-5 py-3.5 rounded-xl bg-gbAmber text-gbNavy border border-amber-300 font-accent text-sm font-bold shadow-md shadow-amber-500/15 hover:bg-amber-400 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 cursor-pointer focus:outline-none focus:ring-2 focus:ring-gbAmber focus:ring-offset-2 focus:ring-offset-gbNavyElevated"
-            >
-              <span>Request an Estimate</span>
-              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
-              </svg>
-            </button>
-          </div>
-        </article>
-
-        <!-- Surface 2: House Siding & Exterior Trim -->
-        <article class="rounded-3xl bg-gbNavyElevated border border-gbBorderDark p-7 sm:p-8 flex flex-col justify-between hover:border-gbBlue/70 transition-colors duration-200">
-          <div class="space-y-4">
-            <h3 class="font-heading font-bold text-xl sm:text-2xl text-gbWhite leading-snug">
-              House Siding &amp; Exterior Trim
-            </h3>
-            <p class="text-sm sm:text-base text-gbInkMuted leading-relaxed">
-              House siding, fascia, soffits, and exterior walls washed with controlled treatment methods suited to delicate exterior finishes.
-            </p>
-          </div>
-          <div class="mt-8 pt-5 border-t border-gbBorderDark">
-            <button
-              type="button"
-              data-reason="Residential Estimate"
-              data-prefill="Residential Estimate — House Siding & Exterior Trim cleaning: "
-              class="gb-surface-card w-full inline-flex items-center justify-between gap-3 px-5 py-3.5 rounded-xl bg-gbAmber text-gbNavy border border-amber-300 font-accent text-sm font-bold shadow-md shadow-amber-500/15 hover:bg-amber-400 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 cursor-pointer focus:outline-none focus:ring-2 focus:ring-gbAmber focus:ring-offset-2 focus:ring-offset-gbNavyElevated"
-            >
-              <span>Request an Estimate</span>
-              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
-              </svg>
-            </button>
-          </div>
-        </article>
-
-        <!-- Surface 3: Patios, Steps & Commercial Walkways -->
-        <article class="rounded-3xl bg-gbNavyElevated border border-gbBorderDark p-7 sm:p-8 flex flex-col justify-between hover:border-gbBlue/70 transition-colors duration-200">
-          <div class="space-y-4">
-            <h3 class="font-heading font-bold text-xl sm:text-2xl text-gbWhite leading-snug">
-              Patios, Steps &amp; Commercial Walkways
-            </h3>
-            <p class="text-sm sm:text-base text-gbInkMuted leading-relaxed">
-              Front steps, breezeways, patios, and retail sidewalks cleaned so residents, visitors, and customers arrive to a tidy exterior.
-            </p>
-          </div>
-          <div class="mt-8 pt-5 border-t border-gbBorderDark">
-            <button
-              type="button"
-              data-reason="Commercial Property Quote"
-              data-prefill="Commercial Property Quote — Patios, Steps & Commercial Walkways: "
-              class="gb-surface-card w-full inline-flex items-center justify-between gap-3 px-5 py-3.5 rounded-xl bg-gbAmber text-gbNavy border border-amber-300 font-accent text-sm font-bold shadow-md shadow-amber-500/15 hover:bg-amber-400 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 cursor-pointer focus:outline-none focus:ring-2 focus:ring-gbAmber focus:ring-offset-2 focus:ring-offset-gbNavyElevated"
-            >
-              <span>Request an Estimate</span>
-              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
-              </svg>
-            </button>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5) REQUEST ESTIMATE SECTION (#estimate — Light Surface) -->
-  <section id="estimate" class="py-16 sm:py-24 bg-gbLightSurface text-gbNavy">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
-      <div class="max-w-3xl mx-auto">
-        <div class="mb-8 space-y-2.5">
-          <p class="font-accent text-xs font-bold uppercase tracking-[0.18em] text-gbBlue">
-            Fast Project Quote
+          <p class="text-base sm:text-lg text-gbInkMuted leading-relaxed max-w-2xl">
+            Good Brothers Pressure Washing delivers calibrated soft washing, surface-safe pressure cleaning, and concrete restoration for homes and commercial properties—built on disciplined prep, clean water control, and dependable follow-through.
           </p>
-          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-gbNavy tracking-tight">
-            Request an Estimate
-          </h2>
-          <p class="text-base text-gbInkDarkMuted">
-            Tell us what surfaces need attention and we will follow up promptly with clear next steps.
-          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-wrap items-center gap-4 pt-1">
+            <a
+              href="#estimate"
+              class="inline-flex items-center justify-center rounded-lg bg-gbBlue hover:bg-blue-600 text-gbWhite font-accent font-bold text-sm sm:text-base px-6 py-3.5 shadow-lg shadow-blue-950/50 transition-all"
+            >
+              Request a Free Estimate
+            </a>
+            <a
+              href="#services"
+              class="inline-flex items-center justify-center rounded-lg bg-gbNavyElevated hover:bg-gbNavyCard text-gbWhite border border-gbBorderDark font-accent font-semibold text-sm sm:text-base px-6 py-3.5 transition-colors"
+            >
+              Explore Services
+            </a>
+          </div>
+
+          <!-- Trust / Standards Strip -->
+          <div class="pt-4 grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-gbBorderDark text-sm">
+            <div class="flex items-start gap-2.5">
+              <span class="mt-1 w-2 h-2 rounded-full bg-gbBlue shrink-0"></span>
+              <div>
+                <div class="font-accent font-bold text-gbWhite">Surface-Matched Pressure</div>
+                <div class="text-xs text-gbInkMuted">Soft wash for siding &amp; roofs; rotary clean for concrete.</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-2.5">
+              <span class="mt-1 w-2 h-2 rounded-full bg-gbAmber shrink-0"></span>
+              <div>
+                <div class="font-accent font-bold text-gbWhite">Property &amp; Plant Care</div>
+                <div class="text-xs text-gbInkMuted">Pre-wetting, rinsing, and perimeter protection on every job.</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-2.5">
+              <span class="mt-1 w-2 h-2 rounded-full bg-gbBlue shrink-0"></span>
+              <div>
+                <div class="font-accent font-bold text-gbWhite">Clear Scope &amp; Quotes</div>
+                <div class="text-xs text-gbInkMuted">Straightforward estimates with zero surprise add-ons.</div>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <div class="rounded-3xl bg-gbWhite border border-gbBorderLight p-6 sm:p-10 shadow-sm">
-          <!-- Submission Confirmation View -->
-          <div id="formConfirmation" class="hidden space-y-6" role="status" aria-live="polite">
-            <div class="flex items-center justify-between gap-4 pb-4 border-b border-gbBorderLight">
-              <div class="flex items-center gap-3">
-                <span class="w-10 h-10 rounded-full bg-gbAmber text-gbNavy flex items-center justify-center font-bold shrink-0">
-                  ✓
-                </span>
+        <!-- Right Visual Brand Card -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-gbNavyElevated border border-gbBorderDark p-6 sm:p-8 shadow-2xl space-y-6">
+            <div class="flex items-center justify-between gap-4 pb-5 border-b border-gbBorderDark">
+              <div class="flex items-center gap-3.5">
+                <svg class="w-14 h-14 shrink-0" viewBox="0 0 64 64" role="img" aria-label="Good Brothers Emblem">
+                  <use href="#gb-mark-bar"></use>
+                </svg>
                 <div>
-                  <h3 class="font-heading font-bold text-xl text-gbNavy">Estimate Request Received</h3>
-                  <p class="text-xs text-gbInkDarkMuted">
-                    Reference: <span id="confirmRef" class="font-mono font-semibold text-gbBlue"></span>
-                  </p>
+                  <div class="font-accent text-xs font-bold uppercase tracking-widest text-gbAmber">Field Standard</div>
+                  <div class="font-heading font-extrabold text-lg text-gbWhite">Good Brothers</div>
                 </div>
               </div>
-              <span class="px-3 py-1 rounded-full bg-blue-50 text-gbBlue font-accent text-xs font-bold">
-                Submitted
+              <span class="rounded-md bg-gbBlue/15 border border-gbBlue/40 px-2.5 py-1 font-accent text-xs font-semibold text-gbBlue">
+                Residential &amp; Commercial
               </span>
             </div>
 
-            <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 rounded-2xl bg-gbLightSurface border border-gbBorderLight p-5 text-sm">
-              <div>
-                <dt class="font-accent text-xs font-bold uppercase tracking-wider text-gbInkDarkMuted">Name</dt>
-                <dd id="confirmName" class="font-semibold text-gbNavy mt-0.5"></dd>
+            <div class="space-y-4 text-sm">
+              <div class="rounded-xl bg-gbNavyCard/80 border border-gbBorderDark p-4">
+                <div class="font-accent font-bold text-gbWhite mb-1">House &amp; Siding Soft Washing</div>
+                <p class="text-gbInkMuted text-xs sm:text-sm leading-relaxed">
+                  Targeted low-pressure treatment that lifts algae, mildew, pollen, and organic staining without forcing water behind siding or trim.
+                </p>
               </div>
-              <div>
-                <dt class="font-accent text-xs font-bold uppercase tracking-wider text-gbInkDarkMuted">Reason</dt>
-                <dd id="confirmReason" class="font-semibold text-gbBlue mt-0.5"></dd>
+              <div class="rounded-xl bg-gbNavyCard/80 border border-gbBorderDark p-4">
+                <div class="font-accent font-bold text-gbWhite mb-1">Driveways, Walkways &amp; Patios</div>
+                <p class="text-gbInkMuted text-xs sm:text-sm leading-relaxed">
+                  Even rotary surface cleaning and post-treatment to brighten weathered concrete, pavers, and entryways without striping.
+                </p>
               </div>
-              <div>
-                <dt class="font-accent text-xs font-bold uppercase tracking-wider text-gbInkDarkMuted">Phone Number</dt>
-                <dd id="confirmPhone" class="text-gbNavy mt-0.5"></dd>
-              </div>
-              <div>
-                <dt class="font-accent text-xs font-bold uppercase tracking-wider text-gbInkDarkMuted">Email</dt>
-                <dd id="confirmEmail" class="text-gbNavy mt-0.5 break-all"></dd>
-              </div>
-              <div>
-                <dt class="font-accent text-xs font-bold uppercase tracking-wider text-gbInkDarkMuted">SMS / Text Updates</dt>
-                <dd id="confirmSmsOptIn" class="font-semibold text-gbNavy mt-0.5"></dd>
-              </div>
-              <div class="sm:col-span-2">
-                <dt class="font-accent text-xs font-bold uppercase tracking-wider text-gbInkDarkMuted">Message</dt>
-                <dd id="confirmMessage" class="text-gbInkDarkMuted mt-1 whitespace-pre-line"></dd>
-              </div>
-            </dl>
+            </div>
 
-            <div class="flex flex-wrap items-center gap-3">
+            <div class="pt-2 flex items-center justify-between text-xs text-gbInkMuted">
+              <span>Fast response on all estimate requests</span>
+              <a href="#estimate" class="font-accent font-bold text-gbAmber hover:underline">
+                Start Quote &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: CORE SERVICES (Light Surface #F8FAFC / #FFFFFF) -->
+    <section id="services" class="bg-gbLightSurface text-gbNavy py-20 lg:py-24 border-b border-gbBorderLight">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="max-w-3xl mb-14">
+          <div class="font-accent text-xs font-bold uppercase tracking-widest text-gbBlue mb-2">
+            Core Services
+          </div>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-4xl tracking-tight text-gbNavy mb-4">
+            Purpose-Built Exterior Cleaning for Lasting Curb Appeal
+          </h2>
+          <p class="text-gbInkDarkMuted text-base sm:text-lg leading-relaxed">
+            Every surface responds differently to pressure and cleaning chemistry. We match our method to the material so your property gets a thorough clean without damage.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <!-- Service 1 -->
+          <article class="rounded-2xl bg-gbWhite border border-gbBorderLight p-7 shadow-sm flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl bg-gbBlue/10 text-gbBlue flex items-center justify-center font-heading font-extrabold text-base">
+                01
+              </div>
+              <h3 class="font-heading font-bold text-xl text-gbNavy">House Soft Washing</h3>
+              <p class="text-gbInkDarkMuted text-sm leading-relaxed">
+                Gentle, effective exterior washing for vinyl, hardie/fiber cement, painted wood, and stucco siding—removing green algae, mildew, cobwebs, and oxidation haze safely.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gbBorderLight">
+              <a href="#estimate" data-preset-service="House Soft Washing" class="preset-service-link font-accent text-sm font-bold text-gbBlue hover:text-blue-700">
+                Request House Wash Quote &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="rounded-2xl bg-gbWhite border border-gbBorderLight p-7 shadow-sm flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl bg-gbBlue/10 text-gbBlue flex items-center justify-center font-heading font-extrabold text-base">
+                02
+              </div>
+              <h3 class="font-heading font-bold text-xl text-gbNavy">Driveway &amp; Concrete Cleaning</h3>
+              <p class="text-gbInkDarkMuted text-sm leading-relaxed">
+                High-efficiency surface cleaning for driveways, sidewalks, aprons, and pool decks to clear black mildew, tire marks, dirt buildup, and weathering.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gbBorderLight">
+              <a href="#estimate" data-preset-service="Driveway & Concrete Cleaning" class="preset-service-link font-accent text-sm font-bold text-gbBlue hover:text-blue-700">
+                Request Concrete Quote &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="rounded-2xl bg-gbWhite border border-gbBorderLight p-7 shadow-sm flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl bg-gbBlue/10 text-gbBlue flex items-center justify-center font-heading font-extrabold text-base">
+                03
+              </div>
+              <h3 class="font-heading font-bold text-xl text-gbNavy">Patios, Decks &amp; Fences</h3>
+              <p class="text-gbInkDarkMuted text-sm leading-relaxed">
+                Careful restoration for backyard gathering spaces, wood or composite decking, and privacy fencing so outdoor living areas look inviting again.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gbBorderLight">
+              <a href="#estimate" data-preset-service="Patios, Decks & Fences" class="preset-service-link font-accent text-sm font-bold text-gbBlue hover:text-blue-700">
+                Request Patio / Fence Quote &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="rounded-2xl bg-gbWhite border border-gbBorderLight p-7 shadow-sm flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl bg-gbBlue/10 text-gbBlue flex items-center justify-center font-heading font-extrabold text-base">
+                04
+              </div>
+              <h3 class="font-heading font-bold text-xl text-gbNavy">Gutter Exterior Brightening</h3>
+              <p class="text-gbInkDarkMuted text-sm leading-relaxed">
+                Targeted exterior gutter cleaning to lift dark tiger striping, grime, and buildup along fascia lines for a crisp, finished roofline.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gbBorderLight">
+              <a href="#estimate" data-preset-service="Gutter Exterior Brightening" class="preset-service-link font-accent text-sm font-bold text-gbBlue hover:text-blue-700">
+                Request Gutter Brightening &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="rounded-2xl bg-gbWhite border border-gbBorderLight p-7 shadow-sm flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl bg-gbBlue/10 text-gbBlue flex items-center justify-center font-heading font-extrabold text-base">
+                05
+              </div>
+              <h3 class="font-heading font-bold text-xl text-gbNavy">Commercial Storefronts &amp; Walkways</h3>
+              <p class="text-gbInkDarkMuted text-sm leading-relaxed">
+                Reliable exterior upkeep for storefronts, entryways, breezeways, and small commercial properties so customers walk into a clean first impression.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gbBorderLight">
+              <a href="#estimate" data-preset-service="Commercial Storefronts & Walkways" class="preset-service-link font-accent text-sm font-bold text-gbBlue hover:text-blue-700">
+                Request Commercial Quote &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="rounded-2xl bg-gbWhite border border-gbBorderLight p-7 shadow-sm flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl bg-gbBlue/10 text-gbBlue flex items-center justify-center font-heading font-extrabold text-base">
+                06
+              </div>
+              <h3 class="font-heading font-bold text-xl text-gbNavy">Full Property Exterior Bundles</h3>
+              <p class="text-gbInkDarkMuted text-sm leading-relaxed">
+                Combine siding, driveway, walkways, and patio cleaning into a single scheduled visit for cohesive results and streamlined pricing.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-gbBorderLight">
+              <a href="#estimate" data-preset-service="Full Property Exterior Bundle" class="preset-service-link font-accent text-sm font-bold text-gbBlue hover:text-blue-700">
+                Request Bundle Estimate &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: WHAT WE RESTORE (Dark Secondary Canvas #0D203C / #0A192F) -->
+    <section id="restore" class="bg-gbNavyElevated text-gbWhite py-20 lg:py-24 border-b border-gbBorderDark">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="max-w-3xl mb-14">
+          <div class="font-accent text-xs font-bold uppercase tracking-widest text-gbAmber mb-2">
+            What We Restore
+          </div>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-4xl tracking-tight text-gbWhite mb-4">
+            Surface Guide: Materials &amp; Problem Areas We Treat
+          </h2>
+          <p class="text-gbInkMuted text-base sm:text-lg leading-relaxed">
+            Instead of guesswork or one-size-fits-all blasting, we select the right wash method and treatment for each surface type around your property.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Card 1 -->
+          <div class="rounded-2xl bg-gbNavyCard border border-gbBorderDark p-6 sm:p-7 flex flex-col justify-between gap-5">
+            <div class="space-y-2.5">
+              <div class="font-accent text-xs font-bold uppercase tracking-wider text-gbBlue">Siding &amp; Facades</div>
+              <h3 class="font-heading font-bold text-xl text-gbWhite">Vinyl, Hardie Plank, Stucco &amp; Painted Wood</h3>
+              <p class="text-sm text-gbInkMuted leading-relaxed">
+                Treats green algae, black mold spores, pollen film, and airborne grime using controlled soft-wash application and thorough rinsing.
+              </p>
+            </div>
+            <div>
               <button
-                id="resetFormBtn"
                 type="button"
-                class="px-6 py-3 rounded-full bg-gbAmber text-gbNavy font-accent font-bold text-sm hover:bg-amber-400 transition-colors cursor-pointer"
+                data-preset-surface="Siding / House Exterior"
+                class="preset-surface-btn inline-flex items-center justify-center rounded-lg bg-gbAmber hover:bg-amber-400 text-gbNavy font-accent font-bold text-xs sm:text-sm px-4 py-2.5 transition-colors"
               >
-                Request Another Estimate
+                Get Estimate for Siding &rarr;
               </button>
-              <button
-                id="copySummaryBtn"
-                type="button"
-                class="px-5 py-3 rounded-full bg-gbNavy text-gbWhite font-accent font-semibold text-sm hover:bg-gbBlue transition-colors cursor-pointer"
-              >
-                Copy Details
-              </button>
-              <span id="copyConfirmText" class="hidden font-accent text-xs font-bold text-gbBlue">
-                Details copied
-              </span>
             </div>
           </div>
 
-          <!-- Estimate Form -->
-          <form id="estimateForm" novalidate class="space-y-5">
-            <div
-              id="formValidationBanner"
-              role="alert"
-              class="hidden rounded-2xl bg-red-50 border border-red-300 px-4 py-3 text-sm font-medium text-red-700"
-            >
-              Please complete all required fields before submitting.
+          <!-- Card 2 -->
+          <div class="rounded-2xl bg-gbNavyCard border border-gbBorderDark p-6 sm:p-7 flex flex-col justify-between gap-5">
+            <div class="space-y-2.5">
+              <div class="font-accent text-xs font-bold uppercase tracking-wider text-gbBlue">Concrete Flatwork</div>
+              <h3 class="font-heading font-bold text-xl text-gbWhite">Driveways, Sidewalks, Curbs &amp; Pool Aprons</h3>
+              <p class="text-sm text-gbInkMuted leading-relaxed">
+                Removes embedded dirt, dark organic staining, leaf tannins, and surface buildup to restore a bright, uniform concrete finish.
+              </p>
             </div>
-
-            <!-- Name -->
             <div>
-              <label for="estimateName" class="block font-accent text-sm font-bold text-gbNavy mb-1.5">
-                Name <span class="text-gbAmber">*</span>
-              </label>
-              <input
-                id="estimateName"
-                name="name"
-                type="text"
-                required
-                placeholder="Jordan Miller"
-                class="gb-input w-full rounded-xl bg-gbLightSurface border border-gbBorderLight px-4 py-3 text-sm text-gbNavy placeholder:text-slate-400 transition"
-              />
-              <p id="errName" class="hidden mt-1 text-xs font-medium text-red-600">Please enter your name.</p>
+              <button
+                type="button"
+                data-preset-surface="Concrete Driveway / Sidewalk"
+                class="preset-surface-btn inline-flex items-center justify-center rounded-lg bg-gbAmber hover:bg-amber-400 text-gbNavy font-accent font-bold text-xs sm:text-sm px-4 py-2.5 transition-colors"
+              >
+                Get Estimate for Concrete &rarr;
+              </button>
             </div>
+          </div>
 
-            <!-- Phone Number & Email -->
+          <!-- Card 3 -->
+          <div class="rounded-2xl bg-gbNavyCard border border-gbBorderDark p-6 sm:p-7 flex flex-col justify-between gap-5">
+            <div class="space-y-2.5">
+              <div class="font-accent text-xs font-bold uppercase tracking-wider text-gbBlue">Outdoor Living</div>
+              <h3 class="font-heading font-bold text-xl text-gbWhite">Patios, Pavers, Decks &amp; Privacy Fences</h3>
+              <p class="text-sm text-gbInkMuted leading-relaxed">
+                Clears slippery algae, dirt accumulation, and weather wear on patios, brick/stone pavers, decks, and fencing with material-appropriate care.
+              </p>
+            </div>
+            <div>
+              <button
+                type="button"
+                data-preset-surface="Patio / Deck / Fence"
+                class="preset-surface-btn inline-flex items-center justify-center rounded-lg bg-gbAmber hover:bg-amber-400 text-gbNavy font-accent font-bold text-xs sm:text-sm px-4 py-2.5 transition-colors"
+              >
+                Get Estimate for Patios &amp; Fences &rarr;
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="rounded-2xl bg-gbNavyCard border border-gbBorderDark p-6 sm:p-7 flex flex-col justify-between gap-5">
+            <div class="space-y-2.5">
+              <div class="font-accent text-xs font-bold uppercase tracking-wider text-gbBlue">Trim &amp; Commercial</div>
+              <h3 class="font-heading font-bold text-xl text-gbWhite">Gutters, Fascia, Entryways &amp; Storefronts</h3>
+              <p class="text-sm text-gbInkMuted leading-relaxed">
+                Targets exterior gutter faces, entry steps, covered walkways, and business fronts that set the tone for every visitor.
+              </p>
+            </div>
+            <div>
+              <button
+                type="button"
+                data-preset-surface="Gutters / Trim / Commercial"
+                class="preset-surface-btn inline-flex items-center justify-center rounded-lg bg-gbAmber hover:bg-amber-400 text-gbNavy font-accent font-bold text-xs sm:text-sm px-4 py-2.5 transition-colors"
+              >
+                Get Estimate for Trim &amp; Entryways &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: ESTIMATE FORM SECTION (Light Surface #FFFFFF / #F8FAFC) -->
+    <section id="estimate" class="bg-gbWhite text-gbNavy py-20 lg:py-24">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <div class="font-accent text-xs font-bold uppercase tracking-widest text-gbBlue mb-2">
+            Free Estimate Request
+          </div>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-4xl tracking-tight text-gbNavy mb-3">
+            Tell Us About Your Property &amp; Surfaces
+          </h2>
+          <p class="text-gbInkDarkMuted text-sm sm:text-base leading-relaxed">
+            Share a few details below and we will follow up with a clear, no-obligation estimate.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-gbLightSurface border border-gbBorderLight p-6 sm:p-10 shadow-sm">
+          <form id="estimate-form" novalidate class="space-y-6">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <!-- Name -->
               <div>
-                <label for="estimatePhone" class="block font-accent text-sm font-bold text-gbNavy mb-1.5">
+                <label for="name" class="block font-accent text-xs font-bold uppercase tracking-wider text-gbNavy mb-2">
+                  Full Name <span class="text-gbAmber">*</span>
+                </label>
+                <input
+                  id="name"
+                  name="name"
+                  type="text"
+                  required
+                  placeholder="Your name"
+                  class="gb-input w-full rounded-lg bg-gbWhite border border-gbBorderLight px-4 py-3 text-sm text-gbNavy placeholder:text-slate-400"
+                />
+              </div>
+
+              <!-- Phone -->
+              <div>
+                <label for="phone" class="block font-accent text-xs font-bold uppercase tracking-wider text-gbNavy mb-2">
                   Phone Number <span class="text-gbAmber">*</span>
                 </label>
                 <input
-                  id="estimatePhone"
+                  id="phone"
                   name="phone"
                   type="tel"
                   required
-                  placeholder="(555) 248-9130"
-                  class="gb-input w-full rounded-xl bg-gbLightSurface border border-gbBorderLight px-4 py-3 text-sm text-gbNavy placeholder:text-slate-400 transition"
+                  placeholder="(555) 234-5678"
+                  class="gb-input w-full rounded-lg bg-gbWhite border border-gbBorderLight px-4 py-3 text-sm text-gbNavy placeholder:text-slate-400"
                 />
-                <p id="errPhone" class="hidden mt-1 text-xs font-medium text-red-600">Please enter a valid phone number.</p>
               </div>
+            </div>
 
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <!-- Email -->
               <div>
-                <label for="estimateEmail" class="block font-accent text-sm font-bold text-gbNavy mb-1.5">
-                  Email <span class="text-gbAmber">*</span>
+                <label for="email" class="block font-accent text-xs font-bold uppercase tracking-wider text-gbNavy mb-2">
+                  Email Address
                 </label>
                 <input
-                  id="estimateEmail"
+                  id="email"
                   name="email"
                   type="email"
-                  required
-                  placeholder="jordan@example.com"
-                  class="gb-input w-full rounded-xl bg-gbLightSurface border border-gbBorderLight px-4 py-3 text-sm text-gbNavy placeholder:text-slate-400 transition"
+                  placeholder="you@example.com"
+                  class="gb-input w-full rounded-lg bg-gbWhite border border-gbBorderLight px-4 py-3 text-sm text-gbNavy placeholder:text-slate-400"
                 />
-                <p id="errEmail" class="hidden mt-1 text-xs font-medium text-red-600">Please enter a valid email address.</p>
+              </div>
+
+              <!-- Service -->
+              <div>
+                <label for="service" class="block font-accent text-xs font-bold uppercase tracking-wider text-gbNavy mb-2">
+                  Service Needed
+                </label>
+                <select
+                  id="service"
+                  name="service"
+                  class="gb-input w-full rounded-lg bg-gbWhite border border-gbBorderLight px-4 py-3 text-sm text-gbNavy"
+                >
+                  <option value="">Select a service...</option>
+                  <option value="House Soft Washing">House Soft Washing</option>
+                  <option value="Driveway & Concrete Cleaning">Driveway &amp; Concrete Cleaning</option>
+                  <option value="Patios, Decks & Fences">Patios, Decks &amp; Fences</option>
+                  <option value="Gutter Exterior Brightening">Gutter Exterior Brightening</option>
+                  <option value="Commercial Storefronts & Walkways">Commercial Storefronts &amp; Walkways</option>
+                  <option value="Full Property Exterior Bundle">Full Property Exterior Bundle</option>
+                </select>
               </div>
             </div>
 
-            <!-- Reason Dropdown -->
+            <!-- Surface -->
             <div>
-              <label for="estimateReason" class="block font-accent text-sm font-bold text-gbNavy mb-1.5">
-                Reason <span class="text-gbAmber">*</span>
+              <label for="surface" class="block font-accent text-xs font-bold uppercase tracking-wider text-gbNavy mb-2">
+                Primary Surface Type
               </label>
-              <select
-                id="estimateReason"
-                name="reason"
-                required
-                class="gb-input w-full rounded-xl bg-gbLightSurface border border-gbBorderLight px-4 py-3 text-sm text-gbNavy transition"
-              >
-                <option value="" disabled selected class="text-slate-400">Select a reason</option>
-                <option value="Residential Estimate">Residential Estimate</option>
-                <option value="HOA & Property Management">HOA &amp; Property Management</option>
-                <option value="Commercial Property Quote">Commercial Property Quote</option>
-                <option value="General Question">General Question</option>
-              </select>
-              <p id="errReason" class="hidden mt-1 text-xs font-medium text-red-600">Please select a reason.</p>
+              <input
+                id="surface"
+                name="surface"
+                type="text"
+                placeholder="e.g., Vinyl siding, concrete driveway, brick patio, wood fence"
+                class="gb-input w-full rounded-lg bg-gbWhite border border-gbBorderLight px-4 py-3 text-sm text-gbNavy placeholder:text-slate-400"
+              />
             </div>
 
-            <!-- Message -->
+            <!-- Project Details -->
             <div>
-              <label for="estimateMessage" class="block font-accent text-sm font-bold text-gbNavy mb-1.5">
-                Message <span class="text-gbAmber">*</span>
+              <label for="details" class="block font-accent text-xs font-bold uppercase tracking-wider text-gbNavy mb-2">
+                Project Notes &amp; Location
               </label>
               <textarea
-                id="estimateMessage"
-                name="message"
+                id="details"
+                name="details"
                 rows="4"
-                required
-                placeholder="Share your property location, surfaces to clean (driveway, siding, patio, commercial walkways), and ideal timeframe..."
-                class="gb-input w-full rounded-xl bg-gbLightSurface border border-gbBorderLight px-4 py-3 text-sm text-gbNavy placeholder:text-slate-400 transition resize-y"
+                placeholder="Tell us about your city/area, approximate size or stories, and any stains or areas of focus..."
+                class="gb-input w-full rounded-lg bg-gbWhite border border-gbBorderLight px-4 py-3 text-sm text-gbNavy placeholder:text-slate-400"
               ></textarea>
-              <p id="errMessage" class="hidden mt-1 text-xs font-medium text-red-600">Please enter a brief message (at least 5 characters).</p>
             </div>
 
-            <!-- Unchecked SMS / Text Opt-In Checkbox (sms_opt_in) -->
-            <div class="rounded-2xl bg-gbLightSurface border border-gbBorderLight p-4">
-              <label for="smsOptIn" class="flex items-start gap-3 cursor-pointer">
+            <!-- Unchecked SMS / Text Opt-In Checkbox -->
+            <div class="rounded-xl bg-gbWhite border border-gbBorderLight p-4">
+              <label for="sms_opt_in" class="flex items-start gap-3 cursor-pointer select-none">
                 <input
-                  id="smsOptIn"
+                  id="sms_opt_in"
                   name="sms_opt_in"
                   type="checkbox"
-                  class="mt-1 h-4 w-4 shrink-0 rounded border-slate-300 text-gbBlue focus:ring-2 focus:ring-gbBlue cursor-pointer"
+                  class="mt-1 h-4 w-4 rounded border-slate-300 text-gbBlue focus:ring-gbBlue shrink-0"
                 />
-                <span class="text-xs text-gbInkDarkMuted leading-relaxed">
-                  By checking this box, I agree to receive estimate follow-ups, appointment scheduling updates, and service reminders via SMS/text from <strong class="font-semibold text-gbNavy">Good Brothers Pressure Washing</strong> at the phone number provided. Consent is not a condition of purchase or estimate. Message &amp; data rates may apply; message frequency varies. Reply <strong class="font-semibold text-gbNavy">STOP</strong> to opt out or <strong class="font-semibold text-gbNavy">HELP</strong> for help. See our
-                  <a href="#privacy-policy" data-policy-open="privacy" class="underline font-semibold text-gbBlue hover:text-gbNavy transition-colors">Privacy Policy</a>
-                  and
-                  <a href="#terms-of-use" data-policy-open="terms" class="underline font-semibold text-gbBlue hover:text-gbNavy transition-colors">Terms of Use</a>.
+                <span class="text-xs sm:text-sm text-gbInkDarkMuted leading-relaxed">
+                  <strong class="text-gbNavy font-semibold">SMS / Text Updates (Optional):</strong>
+                  By checking this box, I agree to receive estimate updates, scheduling texts, and service messages from Good Brothers Pressure Washing. Message and data rates may apply; message frequency varies. Reply STOP to opt out or HELP for help. See our
+                  <a href="#sms-terms" data-modal-target="sms-terms" class="open-policy-modal underline font-semibold text-gbBlue hover:text-blue-700">
+                    SMS Terms
+                  </a>.
                 </span>
               </label>
             </div>
 
-            <!-- Primary Amber Conversion CTA + Privacy & First-Party Analytics Notices -->
-            <div class="pt-1 space-y-3">
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <button
-                  id="submitFormBtn"
-                  type="submit"
-                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-gbAmber text-gbNavy font-accent font-bold text-sm hover:bg-amber-400 transition-colors duration-200 shadow-sm cursor-pointer"
-                >
-                  <span id="submitBtnLabel">Request an Estimate</span>
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                  </svg>
-                </button>
-                <span id="webhookStatusText" class="text-xs text-gbInkDarkMuted"></span>
-              </div>
+            <!-- Form Status Feedback -->
+            <div id="form-status" role="status" aria-live="polite" class="hidden rounded-lg p-4 text-sm font-medium"></div>
 
-              <!-- Under-Submit Privacy Note -->
-              <p class="text-xs text-gbInkDarkMuted leading-relaxed">
-                <strong class="font-semibold text-gbNavy">Privacy Note:</strong> We use the information you submit solely to prepare your estimate, schedule service, and respond to your inquiry—never to sell your contact details to third parties. Review our
-                <a href="#privacy-policy" data-policy-open="privacy" class="underline font-semibold text-gbBlue hover:text-gbNavy transition-colors">Privacy Policy</a>.
-              </p>
+            <!-- Submit Button -->
+            <div class="pt-1">
+              <button
+                type="submit"
+                id="submit-estimate-btn"
+                class="w-full inline-flex items-center justify-center rounded-lg bg-gbBlue hover:bg-blue-600 disabled:opacity-60 text-gbWhite font-accent font-bold text-sm sm:text-base px-6 py-4 shadow-md transition-colors cursor-pointer"
+              >
+                Submit Free Estimate Request
+              </button>
 
-              <!-- First-Party Analytics & Tracking Notice -->
-              <p class="text-xs text-gbInkDarkMuted leading-relaxed pt-2 border-t border-gbBorderLight">
-                <strong class="font-semibold text-gbNavy">Analytics &amp; Tracking Notice:</strong> This site uses basic first-party page and form interaction measurement (such as section navigation, estimate button clicks, and form submissions) to understand visitor interest and improve service responsiveness. Learn more in our
-                <a href="#privacy-policy" data-policy-open="privacy" class="underline font-semibold text-gbBlue hover:text-gbNavy transition-colors">Privacy Policy</a>.
+              <!-- Privacy Note Under Submit Button -->
+              <p class="mt-3 text-xs text-gbInkDarkMuted leading-relaxed text-center">
+                Your contact and property details are used strictly to prepare and follow up on your estimate request—never sold to third parties. Review our
+                <a href="#privacy-policy" data-modal-target="privacy-policy" class="open-policy-modal underline font-semibold text-gbNavy hover:text-gbBlue">
+                  Privacy Policy
+                </a>
+                and
+                <a href="#terms-of-use" data-modal-target="terms-of-use" class="open-policy-modal underline font-semibold text-gbNavy hover:text-gbBlue">
+                  Terms of Use
+                </a>.
               </p>
             </div>
           </form>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- 7) FOOTER (Brand/Portfolio Line with Tzurix, Navigation, Legal Links, Copyright) -->
+        <!-- First-Party Analytics & Tracking Notice -->
+        <div class="mt-6 rounded-xl bg-gbLightSurface border border-gbBorderLight px-5 py-4 text-xs text-gbInkDarkMuted leading-relaxed">
+          <strong class="font-accent font-bold text-gbNavy">First-Party Analytics &amp; Tracking Notice:</strong>
+          This site uses lightweight first-party measurements and standard form submission logs to understand page visits, estimate requests, and service interest so we can improve site reliability and response quality. We do not rely on third-party ad-network cookie walls to view this page.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (Brand/Portfolio Line, Core Navigation Links, Policy & Legal, Copyright Line) -->
   <footer class="bg-gbNavy text-gbWhite border-t border-gbBorderDark">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-10 space-y-6">
-      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-        <!-- Brand & Portfolio Attribution -->
-        <div class="flex items-start sm:items-center gap-3.5">
-          <svg class="w-10 h-10 shrink-0 mt-0.5 sm:mt-0" viewBox="0 0 64 64" role="img" aria-label="Good Brothers Precision Bar Monogram">
-            <use href="#gb-mark-bar"></use>
-          </svg>
-          <div class="space-y-0.5">
-            <p class="font-heading font-bold text-sm sm:text-base text-gbWhite">
-              Good Brothers Pressure Washing — One Standard....Exceptionally Clean.
-            </p>
-            <p class="font-accent text-xs font-semibold text-gbBlue">
-              A Tzurix Portfolio Company
-            </p>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-gbBorderDark">
+        <!-- Brand & Portfolio Line -->
+        <div class="md:col-span-6 space-y-3">
+          <div class="flex items-center gap-3">
+            <svg class="w-10 h-10 shrink-0" viewBox="0 0 64 64" role="img" aria-label="Good Brothers Mark">
+              <use href="#gb-mark-bar"></use>
+            </svg>
+            <div>
+              <div class="font-heading font-extrabold text-base text-gbWhite">Good Brothers Pressure Washing</div>
+              <div class="font-accent text-xs font-semibold text-gbAmber">One Standard....Exceptionally Clean.</div>
+            </div>
           </div>
+          <p class="text-sm text-gbInkMuted leading-relaxed max-w-lg">
+            Part of the <strong class="text-gbWhite font-semibold">Tzurix</strong> portfolio (<a href="https://tzurix.com" target="_blank" rel="noopener noreferrer" class="underline hover:text-gbWhite">tzurix.com</a>) — dedicated to disciplined exterior cleaning, surface preservation, and straightforward customer service.
+          </p>
         </div>
 
-        <!-- Core Navigation & Legal Links -->
-        <div class="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-8 text-xs sm:text-sm font-accent">
-          <nav aria-label="Footer navigation" class="flex flex-wrap items-center gap-5">
-            <a href="#services" class="text-gbInkMuted hover:text-gbWhite transition-colors">Services</a>
-            <a href="#restore" class="text-gbInkMuted hover:text-gbWhite transition-colors">What We Restore</a>
-            <a href="#estimate" class="text-gbInkMuted hover:text-gbWhite transition-colors">Request an Estimate</a>
-          </nav>
+        <!-- Core Navigation Links -->
+        <div class="md:col-span-3 space-y-3">
+          <div class="font-accent text-xs font-bold uppercase tracking-widest text-gbAmber">Navigation</div>
+          <ul class="space-y-2 text-sm text-gbInkMuted">
+            <li><a href="#hero" class="hover:text-gbWhite transition-colors">Overview</a></li>
+            <li><a href="#services" class="hover:text-gbWhite transition-colors">Services</a></li>
+            <li><a href="#restore" class="hover:text-gbWhite transition-colors">What We Restore</a></li>
+            <li><a href="#estimate" class="hover:text-gbWhite transition-colors">Request Free Estimate</a></li>
+          </ul>
+        </div>
 
-          <nav aria-label="Legal and policy links" class="flex flex-wrap items-center gap-5">
-            <a href="#privacy-policy" data-policy-open="privacy" class="text-gbInkMuted hover:text-gbAmber transition-colors">Privacy Policy</a>
-            <a href="#terms-of-use" data-policy-open="terms" class="text-gbInkMuted hover:text-gbAmber transition-colors">Terms of Use</a>
-            <a href="#sms-terms" data-policy-open="sms" class="text-gbInkMuted hover:text-gbAmber transition-colors">SMS Terms</a>
-          </nav>
+        <!-- Policy & Legal Links -->
+        <div class="md:col-span-3 space-y-3">
+          <div class="font-accent text-xs font-bold uppercase tracking-widest text-gbAmber">Policy &amp; Legal</div>
+          <ul class="space-y-2 text-sm text-gbInkMuted">
+            <li>
+              <a href="#privacy-policy" data-modal-target="privacy-policy" class="open-policy-modal hover:text-gbWhite transition-colors">
+                Privacy Policy
+              </a>
+            </li>
+            <li>
+              <a href="#terms-of-use" data-modal-target="terms-of-use" class="open-policy-modal hover:text-gbWhite transition-colors">
+                Terms of Use
+              </a>
+            </li>
+            <li>
+              <a href="#sms-terms" data-modal-target="sms-terms" class="open-policy-modal hover:text-gbWhite transition-colors">
+                SMS / Text Terms
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
 
       <!-- Copyright Line -->
-      <div class="pt-5 border-t border-gbBorderDark flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gbInkMuted">
-        <p class="font-accent">© 2026 Good Brothers Pressure Washing. All rights reserved.</p>
-        <p class="font-accent">A Tzurix Portfolio Company · First-party telemetry enabled.</p>
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gbInkMuted">
+        <p>&copy; <span id="copyright-year">2026</span> Good Brothers Pressure Washing &amp; Tzurix. All rights reserved.</p>
+        <p>One Standard....Exceptionally Clean.</p>
       </div>
     </div>
   </footer>
 
-  <!-- 6) INTERACTIVE POLICY MODAL FOR #privacy-policy, #terms-of-use, AND #sms-terms -->
+  <!-- POLICY & LEGAL MODAL DIALOG -->
   <div
-    id="policyModal"
+    id="policy-modal"
     role="dialog"
     aria-modal="true"
-    aria-labelledby="policyModalTitle"
-    class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 p-4"
+    aria-labelledby="policy-modal-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4"
   >
-    <div id="policyModalCard" class="w-full max-w-2xl rounded-3xl bg-gbWhite text-gbNavy border border-gbBorderLight shadow-2xl overflow-hidden">
-      <div class="flex items-center justify-between gap-4 px-6 py-4 bg-gbNavy text-gbWhite border-b border-gbBorderDark">
-        <div>
-          <p class="font-accent text-[11px] font-bold uppercase tracking-[0.16em] text-gbBlue">
-            Good Brothers Pressure Washing
-          </p>
-          <h3 id="policyModalTitle" class="font-heading font-bold text-lg sm:text-xl text-gbWhite">
-            Privacy Policy
-          </h3>
-        </div>
+    <div class="relative w-full max-w-xl rounded-2xl bg-gbWhite text-gbNavy border border-gbBorderLight shadow-2xl overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-gbBorderLight bg-gbLightSurface">
+        <h3 id="policy-modal-title" class="font-heading font-extrabold text-lg text-gbNavy">Policy Information</h3>
         <button
-          id="closePolicyModalBtn"
           type="button"
-          aria-label="Close policy dialog"
-          class="p-2 rounded-xl bg-white/10 text-gbWhite hover:bg-white/20 transition cursor-pointer"
+          id="close-policy-modal"
+          aria-label="Close modal"
+          class="rounded-lg p-1.5 text-gbInkDarkMuted hover:bg-slate-200 hover:text-gbNavy transition-colors cursor-pointer"
         >
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
           </svg>
         </button>
       </div>
-
-      <div id="policyModalBody" class="px-6 py-5 max-h-[65vh] overflow-y-auto space-y-4 text-sm text-gbInkDarkMuted leading-relaxed">
-        <!-- Populated dynamically when opening #privacy-policy, #terms-of-use, or #sms-terms -->
-      </div>
-
-      <div class="px-6 py-4 bg-gbLightSurface border-t border-gbBorderLight flex flex-wrap items-center justify-between gap-3">
-        <span class="font-accent text-xs text-gbInkDarkMuted">
-          A Tzurix Portfolio Company · © 2026 Good Brothers Pressure Washing
-        </span>
+      <div id="policy-modal-body" class="p-6 space-y-3 text-sm text-gbInkDarkMuted leading-relaxed max-h-[70vh] overflow-y-auto"></div>
+      <div class="px-6 py-4 border-t border-gbBorderLight bg-gbLightSurface flex justify-end">
         <button
-          id="donePolicyModalBtn"
           type="button"
-          class="px-5 py-2.5 rounded-full bg-gbAmber text-gbNavy font-accent text-xs font-bold hover:bg-amber-400 transition-colors cursor-pointer"
+          id="done-policy-modal"
+          class="rounded-lg bg-gbBlue hover:bg-blue-600 text-gbWhite font-accent font-semibold text-sm px-5 py-2 transition-colors cursor-pointer"
         >
           Close
         </button>
@@ -791,398 +766,241 @@
     </div>
   </div>
 
-  <!-- Interactive Page & Form Logic -->
+  <!-- INTERACTIVE SCRIPTS -->
   <script>
     (function () {
-      // Optional Google Apps Script Web App URL for Google Sheet + Email alerts
-      const GOOGLE_APPS_SCRIPT_WEBHOOK_URL = '';
+      const WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycby7CMJ_k2c5hBeY5H202w9vPXYWdaTs831NLwWsjkFYyi2at8f8OTOJ7lyjhxBWMXUA/exec';
 
-      // Lightweight first-party telemetry helper
-      function trackFirstPartyEvent(eventName, detail) {
-        try {
-          window.dataLayer = window.dataLayer || [];
-          window.dataLayer.push({
-            event: eventName,
-            brand: 'Good Brothers Pressure Washing',
-            timestamp: new Date().toISOString(),
-            detail: detail || {},
-          });
-        } catch (err) {
-          // Telemetry fallback ignored in restricted contexts
-        }
-      }
-
-      const webhookStatusEl = document.getElementById('webhookStatusText');
-      if (webhookStatusEl) {
-        webhookStatusEl.textContent = GOOGLE_APPS_SCRIPT_WEBHOOK_URL.trim()
-          ? 'Connected to Google Apps Script webhook'
-          : 'Instant request confirmation active';
+      // Copyright year
+      const yearEl = document.getElementById('copyright-year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
       }
 
       // Mobile menu toggle
-      const mobileToggle = document.getElementById('mobileMenuToggle');
-      const mobileDrawer = document.getElementById('mobileMenuDrawer');
-      const hamburgerIcon = document.getElementById('hamburgerIcon');
-      const closeIcon = document.getElementById('closeIcon');
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
 
-      if (mobileToggle && mobileDrawer) {
-        mobileToggle.addEventListener('click', function () {
-          const isOpen = mobileToggle.getAttribute('aria-expanded') === 'true';
-          mobileToggle.setAttribute('aria-expanded', String(!isOpen));
-          mobileDrawer.classList.toggle('hidden');
-          hamburgerIcon.classList.toggle('hidden');
-          closeIcon.classList.toggle('hidden');
+      if (menuBtn && mobileNav) {
+        menuBtn.addEventListener('click', function () {
+          const isOpen = !mobileNav.classList.contains('hidden');
+          mobileNav.classList.toggle('hidden', isOpen);
+          menuBtn.setAttribute('aria-expanded', String(!isOpen));
+          if (iconOpen) iconOpen.classList.toggle('hidden', !isOpen);
+          if (iconClose) iconClose.classList.toggle('hidden', isOpen);
         });
 
-        mobileDrawer.querySelectorAll('a').forEach(function (link) {
+        mobileNav.querySelectorAll('.mobile-nav-link').forEach(function (link) {
           link.addEventListener('click', function () {
-            mobileDrawer.classList.add('hidden');
-            mobileToggle.setAttribute('aria-expanded', 'false');
-            hamburgerIcon.classList.remove('hidden');
-            closeIcon.classList.add('hidden');
+            mobileNav.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            if (iconOpen) iconOpen.classList.remove('hidden');
+            if (iconClose) iconClose.classList.add('hidden');
           });
         });
       }
 
-      // Pre-select inquiry reason from Services or What We Restore cards
-      const reasonSelect = document.getElementById('estimateReason');
-      const messageField = document.getElementById('estimateMessage');
+      // Preset service & surface triggers
+      const serviceSelect = document.getElementById('service');
+      const surfaceInput = document.getElementById('surface');
 
-      function selectEstimateReason(reason, promptPrefix) {
-        if (reasonSelect && reason) {
-          reasonSelect.value = reason;
-          reasonSelect.dispatchEvent(new Event('change'));
-        }
-        if (messageField && promptPrefix && !messageField.value.trim()) {
-          messageField.value = promptPrefix;
-        }
-      }
-
-      document.querySelectorAll('.gb-service-cta').forEach(function (cta) {
-        cta.addEventListener('click', function () {
-          const reason = cta.getAttribute('data-preset-reason');
-          selectEstimateReason(reason, '');
-          trackFirstPartyEvent('service_estimate_click', { reason: reason });
-        });
-      });
-
-      document.querySelectorAll('.gb-surface-card').forEach(function (card) {
-        card.addEventListener('click', function () {
-          const reason = card.getAttribute('data-reason');
-          const prefix = card.getAttribute('data-prefill');
-          selectEstimateReason(reason, prefix);
-          trackFirstPartyEvent('surface_estimate_click', { reason: reason });
-          const estimateEl = document.getElementById('estimate');
-          if (estimateEl) {
-            estimateEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      document.querySelectorAll('.preset-service-link').forEach(function (link) {
+        link.addEventListener('click', function () {
+          const preset = link.getAttribute('data-preset-service');
+          if (preset && serviceSelect) {
+            const matchingOption = Array.from(serviceSelect.options).find(function (opt) {
+              return opt.value === preset;
+            });
+            if (matchingOption) {
+              serviceSelect.value = preset;
+            }
           }
         });
       });
 
-      // Policy Modal Content & Controls (#privacy-policy, #terms-of-use, #sms-terms)
-      const policyModal = document.getElementById('policyModal');
-      const policyModalTitle = document.getElementById('policyModalTitle');
-      const policyModalBody = document.getElementById('policyModalBody');
-      const closePolicyModalBtn = document.getElementById('closePolicyModalBtn');
-      const donePolicyModalBtn = document.getElementById('donePolicyModalBtn');
-      let lastFocusedTrigger = null;
+      document.querySelectorAll('.preset-surface-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const presetSurface = btn.getAttribute('data-preset-surface');
+          if (presetSurface && surfaceInput) {
+            surfaceInput.value = presetSurface;
+          }
+          const estimateSection = document.getElementById('estimate');
+          if (estimateSection) {
+            estimateSection.scrollIntoView({ behavior: 'smooth' });
+          }
+          if (surfaceInput) {
+            setTimeout(function () {
+              surfaceInput.focus();
+            }, 350);
+          }
+        });
+      });
 
-      const policyContentMap = {
-        privacy: {
-          title: 'Privacy Policy & First-Party Analytics',
+      // Policy modals (#privacy-policy, #terms-of-use, #sms-terms)
+      const modalEl = document.getElementById('policy-modal');
+      const modalTitleEl = document.getElementById('policy-modal-title');
+      const modalBodyEl = document.getElementById('policy-modal-body');
+      const closeModalBtn = document.getElementById('close-policy-modal');
+      const doneModalBtn = document.getElementById('done-policy-modal');
+
+      const POLICIES = {
+        'privacy-policy': {
+          title: 'Privacy Policy',
           html: `
-            <p><strong class="text-gbNavy">Effective Date:</strong> December 13, 2026 · Good Brothers Pressure Washing</p>
-            <div>
-              <h4 class="font-heading font-bold text-base text-gbNavy mb-1">1. Information We Collect</h4>
-              <p>When you request an estimate, we collect the contact and project details you provide—such as your name, phone number, email address, inquiry reason, message, and whether you checked the optional SMS/text opt-in box.</p>
-            </div>
-            <div>
-              <h4 class="font-heading font-bold text-base text-gbNavy mb-1">2. How We Use Your Information</h4>
-              <p>We use your submitted information to prepare pressure washing estimates, coordinate site visits or service scheduling, and respond to your questions. We do not sell your personal information to third-party data brokers.</p>
-            </div>
-            <div>
-              <h4 class="font-heading font-bold text-base text-gbNavy mb-1">3. First-Party Page &amp; Form Measurement</h4>
-              <p>We measure basic first-party interactions on this page—such as navigation clicks, service or surface estimate selections, and form submissions—to understand how visitors use the site and improve response workflows.</p>
-            </div>
+            <p><strong class="text-gbNavy">Information We Collect:</strong> When you request an estimate, we collect the contact information and property/surface details you provide (such as your name, phone number, email address, selected service, surface type, project notes, and optional SMS consent choice).</p>
+            <p><strong class="text-gbNavy">How We Use Information:</strong> We use your submission to prepare estimates, schedule or coordinate service inquiries, and improve our offerings under Good Brothers Pressure Washing and Tzurix. We do not sell your personal contact information to third parties.</p>
+            <p><strong class="text-gbNavy">Analytics &amp; Retention:</strong> We use first-party site analytics and operational logs to maintain performance and track estimate submissions. Contact us if you would like to update or remove submitted inquiry details.</p>
           `,
         },
-        terms: {
+        'terms-of-use': {
           title: 'Terms of Use',
           html: `
-            <p><strong class="text-gbNavy">Effective Date:</strong> December 13, 2026 · Good Brothers Pressure Washing</p>
-            <div>
-              <h4 class="font-heading font-bold text-base text-gbNavy mb-1">1. Estimates &amp; Service Scope</h4>
-              <p>Information and submissions on this website are for requesting exterior cleaning estimates and service inquiries. Final scope, surface suitability, and pricing are confirmed once property and surface details are reviewed.</p>
-            </div>
-            <div>
-              <h4 class="font-heading font-bold text-base text-gbNavy mb-1">2. Accurate Property Information</h4>
-              <p>Please provide accurate contact details and surface descriptions so we can recommend appropriate cleaning methods for concrete, siding, trim, patios, steps, or commercial walkways.</p>
-            </div>
-            <div>
-              <h4 class="font-heading font-bold text-base text-gbNavy mb-1">3. Intellectual Property</h4>
-              <p>All branding, monogram marks, copy, and site design elements belong to Good Brothers Pressure Washing or their respective owners.</p>
-            </div>
+            <p><strong class="text-gbNavy">Estimates &amp; Scope:</strong> Information provided on this website is for general informational and estimate-request purposes. Final pricing and scope depend on on-site or verified property conditions, surface material, and requested work.</p>
+            <p><strong class="text-gbNavy">Acceptable Use:</strong> Please submit accurate information when requesting an estimate and do not misuse or disrupt the site or submission endpoint.</p>
+            <p><strong class="text-gbNavy">Updates:</strong> Good Brothers Pressure Washing and Tzurix may update page content, service descriptions, and these terms from time to time.</p>
           `,
         },
-        sms: {
+        'sms-terms': {
           title: 'SMS / Text Messaging Terms',
           html: `
-            <p><strong class="text-gbNavy">Program Name:</strong> Good Brothers Pressure Washing Estimate &amp; Service Updates</p>
-            <div>
-              <h4 class="font-heading font-bold text-base text-gbNavy mb-1">1. Voluntary Opt-In &amp; No Purchase Condition</h4>
-              <p>Checking the SMS/Text opt-in box on the estimate form is optional. Consent to receive text messages from Good Brothers Pressure Washing is not a condition of purchasing services or receiving an estimate.</p>
-            </div>
-            <div>
-              <h4 class="font-heading font-bold text-base text-gbNavy mb-1">2. Message Frequency &amp; Carrier Rates</h4>
-              <p>Message frequency varies based on your estimate request, scheduling coordination, or service follow-ups. Message and data rates may apply depending on your mobile carrier plan.</p>
-            </div>
-            <div>
-              <h4 class="font-heading font-bold text-base text-gbNavy mb-1">3. Opt-Out &amp; Help</h4>
-              <p>Reply <strong class="text-gbNavy">STOP</strong> to any message to opt out of future SMS/text messages, or reply <strong class="text-gbNavy">HELP</strong> for assistance.</p>
-            </div>
+            <p><strong class="text-gbNavy">Consent &amp; Opt-In:</strong> Checking the SMS / Text Updates box is optional and is not required to request an estimate. By opting in, you consent to receive text messages from Good Brothers Pressure Washing regarding estimates, appointments, and service updates.</p>
+            <p><strong class="text-gbNavy">Frequency, Rates &amp; Opt-Out:</strong> Message frequency varies based on your inquiry or service activity. Standard message and data rates may apply. Reply <strong class="text-gbNavy">STOP</strong> to cancel at any time or <strong class="text-gbNavy">HELP</strong> for assistance.</p>
           `,
         },
       };
 
-      function openPolicyModal(policyKey, triggerEl) {
-        const entry = policyContentMap[policyKey] || policyContentMap.privacy;
-        if (!policyModal || !policyModalTitle || !policyModalBody) return;
-        lastFocusedTrigger = triggerEl || document.activeElement;
-        policyModalTitle.textContent = entry.title;
-        policyModalBody.innerHTML = entry.html;
-        policyModal.classList.remove('hidden');
-        policyModal.classList.add('flex');
-        trackFirstPartyEvent('policy_modal_open', { policy: policyKey });
-        if (donePolicyModalBtn) donePolicyModalBtn.focus();
-      }
-
-      function closePolicyModal() {
-        if (!policyModal) return;
-        policyModal.classList.add('hidden');
-        policyModal.classList.remove('flex');
-        if (lastFocusedTrigger && typeof lastFocusedTrigger.focus === 'function') {
-          lastFocusedTrigger.focus();
+      function openPolicyModal(key, hashTarget) {
+        const policy = POLICIES[key];
+        if (!policy || !modalEl || !modalTitleEl || !modalBodyEl) return;
+        modalTitleEl.textContent = policy.title;
+        modalBodyEl.innerHTML = policy.html;
+        modalEl.classList.remove('hidden');
+        modalEl.classList.add('flex');
+        if (hashTarget && history && history.replaceState) {
+          history.replaceState(null, '', '#' + hashTarget);
         }
       }
 
-      document.querySelectorAll('[data-policy-open]').forEach(function (link) {
-        link.addEventListener('click', function (e) {
-          e.preventDefault();
-          const key = link.getAttribute('data-policy-open');
-          openPolicyModal(key, link);
+      function closePolicyModal() {
+        if (!modalEl) return;
+        modalEl.classList.add('hidden');
+        modalEl.classList.remove('flex');
+        if (window.location.hash && ['#privacy-policy', '#terms-of-use', '#sms-terms'].includes(window.location.hash)) {
+          if (history && history.replaceState) {
+            history.replaceState(null, '', window.location.pathname + window.location.search);
+          }
+        }
+      }
+
+      document.querySelectorAll('.open-policy-modal').forEach(function (trigger) {
+        trigger.addEventListener('click', function (e) {
+          const targetKey = trigger.getAttribute('data-modal-target');
+          if (targetKey && POLICIES[targetKey]) {
+            e.preventDefault();
+            openPolicyModal(targetKey, targetKey);
+          }
         });
       });
 
-      if (closePolicyModalBtn) {
-        closePolicyModalBtn.addEventListener('click', closePolicyModal);
-      }
-
-      if (donePolicyModalBtn) {
-        donePolicyModalBtn.addEventListener('click', closePolicyModal);
-      }
-
-      if (policyModal) {
-        policyModal.addEventListener('click', function (e) {
-          if (e.target === policyModal) {
+      if (closeModalBtn) closeModalBtn.addEventListener('click', closePolicyModal);
+      if (doneModalBtn) doneModalBtn.addEventListener('click', closePolicyModal);
+      if (modalEl) {
+        modalEl.addEventListener('click', function (e) {
+          if (e.target === modalEl) {
             closePolicyModal();
           }
         });
       }
 
       document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape' && policyModal && !policyModal.classList.contains('hidden')) {
+        if (e.key === 'Escape' && modalEl && !modalEl.classList.contains('hidden')) {
           closePolicyModal();
         }
       });
 
-      // Sync hash links (#privacy-policy, #terms-of-use, #sms-terms) if visited directly
-      function handleHashPolicy() {
-        const hash = window.location.hash;
-        if (hash === '#privacy-policy') openPolicyModal('privacy');
-        else if (hash === '#terms-of-use') openPolicyModal('terms');
-        else if (hash === '#sms-terms') openPolicyModal('sms');
+      // Open modal if loaded directly with a policy hash
+      const initialHash = window.location.hash ? window.location.hash.replace('#', '') : '';
+      if (POLICIES[initialHash]) {
+        openPolicyModal(initialHash, initialHash);
       }
-      window.addEventListener('hashchange', handleHashPolicy);
 
-      // Form validation & submission confirmation
-      const estimateForm = document.getElementById('estimateForm');
-      const validationBanner = document.getElementById('formValidationBanner');
-      const confirmationBox = document.getElementById('formConfirmation');
-      const submitFormBtn = document.getElementById('submitFormBtn');
-      const submitBtnLabel = document.getElementById('submitBtnLabel');
-      const resetFormBtn = document.getElementById('resetFormBtn');
-      const copySummaryBtn = document.getElementById('copySummaryBtn');
-      const copyConfirmText = document.getElementById('copyConfirmText');
+      // Estimate Form Submission
+      const formEl = document.getElementById('estimate-form');
+      const statusEl = document.getElementById('form-status');
+      const submitBtn = document.getElementById('submit-estimate-btn');
 
-      const nameInput = document.getElementById('estimateName');
-      const phoneInput = document.getElementById('estimatePhone');
-      const emailInput = document.getElementById('estimateEmail');
-      const smsOptInInput = document.getElementById('smsOptIn');
-
-      const errMap = {
-        name: document.getElementById('errName'),
-        phone: document.getElementById('errPhone'),
-        email: document.getElementById('errEmail'),
-        reason: document.getElementById('errReason'),
-        message: document.getElementById('errMessage'),
-      };
-
-      function toggleFieldError(inputEl, errEl, hasError) {
-        if (errEl) errEl.classList.toggle('hidden', !hasError);
-        if (inputEl) {
-          inputEl.classList.toggle('border-red-500', hasError);
-          inputEl.classList.toggle('border-gbBorderDark', !hasError);
+      function showStatus(type, message) {
+        if (!statusEl) return;
+        statusEl.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-900', 'border', 'border-emerald-200', 'bg-amber-50', 'text-amber-950', 'border-amber-200');
+        if (type === 'success') {
+          statusEl.classList.add('bg-emerald-50', 'text-emerald-900', 'border', 'border-emerald-200');
+        } else {
+          statusEl.classList.add('bg-amber-50', 'text-amber-950', 'border', 'border-amber-200');
         }
+        statusEl.textContent = message;
       }
 
-      function validateForm() {
-        let isValid = true;
-
-        const nameValid = nameInput.value.trim().length >= 2;
-        toggleFieldError(nameInput, errMap.name, !nameValid);
-        if (!nameValid) isValid = false;
-
-        const phoneDigits = phoneInput.value.replace(/\D/g, '');
-        const phoneValid = phoneDigits.length >= 7;
-        toggleFieldError(phoneInput, errMap.phone, !phoneValid);
-        if (!phoneValid) isValid = false;
-
-        const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(emailInput.value.trim());
-        toggleFieldError(emailInput, errMap.email, !emailValid);
-        if (!emailValid) isValid = false;
-
-        const reasonValid = Boolean(reasonSelect.value);
-        toggleFieldError(reasonSelect, errMap.reason, !reasonValid);
-        if (!reasonValid) isValid = false;
-
-        const msgValid = messageField.value.trim().length >= 5;
-        toggleFieldError(messageField, errMap.message, !msgValid);
-        if (!msgValid) isValid = false;
-
-        if (validationBanner) {
-          validationBanner.classList.toggle('hidden', isValid);
-          if (!isValid) {
-            validationBanner.textContent = 'Please complete all required fields before submitting.';
-          }
-        }
-
-        return isValid;
-      }
-
-      [nameInput, phoneInput, emailInput, reasonSelect, messageField].forEach(function (field) {
-        if (!field) return;
-        const eventName = field.tagName === 'SELECT' ? 'change' : 'input';
-        field.addEventListener(eventName, function () {
-          if (validationBanner && !validationBanner.classList.contains('hidden')) {
-            validateForm();
-          }
-        });
-      });
-
-      let summaryCopyText = '';
-
-      if (estimateForm) {
-        estimateForm.addEventListener('submit', async function (e) {
+      if (formEl) {
+        formEl.addEventListener('submit', async function (e) {
           e.preventDefault();
-          if (!validateForm()) return;
 
-          const smsOptedIn = Boolean(smsOptInInput && smsOptInInput.checked);
-          const refId = 'GB-' + Math.floor(100000 + Math.random() * 900000);
+          const nameVal = (document.getElementById('name')?.value || '').trim();
+          const phoneVal = (document.getElementById('phone')?.value || '').trim();
+          const emailVal = (document.getElementById('email')?.value || '').trim();
+          const serviceVal = (document.getElementById('service')?.value || '').trim();
+          const surfaceVal = (document.getElementById('surface')?.value || '').trim();
+          const detailsVal = (document.getElementById('details')?.value || '').trim();
+          const smsOptIn = Boolean(document.getElementById('sms_opt_in')?.checked);
+
+          if (!nameVal || !phoneVal) {
+            showStatus('error', 'Please enter your name and phone number so we can follow up on your estimate.');
+            return;
+          }
+
           const payload = {
-            reference: refId,
-            timestamp: new Date().toISOString(),
-            company: 'Good Brothers Pressure Washing',
-            name: nameInput.value.trim(),
-            phone: phoneInput.value.trim(),
-            email: emailInput.value.trim(),
-            reason: reasonSelect.value,
-            message: messageField.value.trim(),
-            sms_opt_in: smsOptedIn,
+            name: nameVal,
+            phone: phoneVal,
+            email: emailVal,
+            service: serviceVal,
+            surface: surfaceVal,
+            details: detailsVal,
+            sms_opt_in: smsOptIn,
+            source: window.location.href,
+            submitted_at: new Date().toISOString(),
           };
 
+          if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending Request...';
+          }
+
           try {
-            if (GOOGLE_APPS_SCRIPT_WEBHOOK_URL.trim()) {
-              if (submitFormBtn) submitFormBtn.disabled = true;
-              if (submitBtnLabel) submitBtnLabel.textContent = 'Submitting...';
-
-              await fetch(GOOGLE_APPS_SCRIPT_WEBHOOK_URL.trim(), {
-                method: 'POST',
-                mode: 'no-cors',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(payload),
-              });
-            }
-
-            document.getElementById('confirmRef').textContent = payload.reference;
-            document.getElementById('confirmName').textContent = payload.name;
-            document.getElementById('confirmReason').textContent = payload.reason;
-            document.getElementById('confirmPhone').textContent = payload.phone;
-            document.getElementById('confirmEmail').textContent = payload.email;
-            document.getElementById('confirmSmsOptIn').textContent = smsOptedIn ? 'Opted In (SMS/Text)' : 'Not Opted In';
-            document.getElementById('confirmMessage').textContent = payload.message;
-
-            summaryCopyText =
-              'Good Brothers Pressure Washing (' + payload.reference + ')\n' +
-              'Name: ' + payload.name + '\n' +
-              'Phone: ' + payload.phone + '\n' +
-              'Email: ' + payload.email + '\n' +
-              'Reason: ' + payload.reason + '\n' +
-              'SMS Opt-In: ' + (smsOptedIn ? 'Yes' : 'No') + '\n' +
-              'Message: ' + payload.message;
-
-            trackFirstPartyEvent('estimate_form_submitted', {
-              reference: payload.reference,
-              reason: payload.reason,
-              sms_opt_in: payload.sms_opt_in,
+            await fetch(WEBHOOK_URL, {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: {
+                'Content-Type': 'text/plain;charset=utf-8',
+              },
+              body: JSON.stringify(payload),
             });
 
-            estimateForm.classList.add('hidden');
-            confirmationBox.classList.remove('hidden');
-            confirmationBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            formEl.reset();
+            showStatus(
+              'success',
+              'Thank you! Your estimate request has been submitted. We will review your details and follow up shortly.'
+            );
           } catch (err) {
-            if (validationBanner) {
-              validationBanner.textContent = 'Unable to submit right now. Please check your connection or webhook URL and try again.';
-              validationBanner.classList.remove('hidden');
-            }
+            showStatus(
+              'error',
+              'We could not send your request automatically. Please try again in a moment.'
+            );
           } finally {
-            if (submitFormBtn) submitFormBtn.disabled = false;
-            if (submitBtnLabel) submitBtnLabel.textContent = 'Request an Estimate';
-          }
-        });
-      }
-
-      if (resetFormBtn) {
-        resetFormBtn.addEventListener('click', function () {
-          estimateForm.reset();
-          if (copyConfirmText) copyConfirmText.classList.add('hidden');
-          if (validationBanner) validationBanner.classList.add('hidden');
-          Object.keys(errMap).forEach(function (key) {
-            if (errMap[key]) errMap[key].classList.add('hidden');
-          });
-          [nameInput, phoneInput, emailInput, reasonSelect, messageField].forEach(function (el) {
-            if (el) el.classList.remove('border-red-500');
-          });
-          confirmationBox.classList.add('hidden');
-          estimateForm.classList.remove('hidden');
-        });
-      }
-
-      if (copySummaryBtn) {
-        copySummaryBtn.addEventListener('click', function () {
-          if (!summaryCopyText) return;
-          try {
-            const tempArea = document.createElement('textarea');
-            tempArea.value = summaryCopyText;
-            tempArea.setAttribute('readonly', '');
-            tempArea.style.position = 'absolute';
-            tempArea.style.left = '-9999px';
-            document.body.appendChild(tempArea);
-            tempArea.select();
-            document.execCommand('copy');
-            document.body.removeChild(tempArea);
-            if (copyConfirmText) copyConfirmText.classList.remove('hidden');
-          } catch (err) {
-            // Clipboard copy unavailable in restricted frame
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.textContent = 'Submit Free Estimate Request';
+            }
           }
         });
       }
